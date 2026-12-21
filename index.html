@@ -360,7 +360,6 @@ document.querySelectorAll('[data-post]').forEach(b=>b.onclick=()=>{location.hash
 fetch('posts.json').then(r=>r.json()).then(d=>{POSTS=d;
   ['All',...new Set(d.map(p=>p.date.slice(0,4)))].forEach(y=>{const c=el('button',{cls:'chip',text:y,'aria-pressed':String(y===year)});c.onclick=()=>{year=y;document.querySelectorAll('#years .chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));draw()};$('#years').append(c)});
   draw();show()}).catch(()=>{$('#cards').replaceChildren(el('p',{text:"Our updates didn't load. Please refresh the page."}))});
-addEventListener('claude:export',e=>e.detail.setRows('#cards',POSTS.map(p=>({Date:day(p.date),Title:p.title,Excerpt:p.excerpt}))));
 </script>
 </body>
 </html>
