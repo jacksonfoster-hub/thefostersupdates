@@ -46,7 +46,7 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
 .top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .top b{font:400 24px var(--display)} .top nav{display:flex;gap:26px;font:400 12px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap} .top nav a{text-decoration:none} .top nav a:hover{color:var(--soft)}
-.top .btn{padding:10px 18px} @media (max-width:860px){.top nav{display:none}}
+.top .btn{padding:10px 18px} @media (max-width:1120px){.top nav{display:none}}
 </style>
 <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <header class="top"><div class="wrap"><a href="#home" style="text-decoration:none"><b>The Fosters</b></a>
@@ -107,7 +107,7 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
     <p class="serif">Before anything else, we want you to know her name. She's kicking up a storm, and every kick is a reminder that she's here and she's fighting.</p>
     <p>The doctors are telling us some pretty hard things, and we expect a NICU stay after she's born. There's been real good news too! Her heart is completely healthy, her kidneys look great, and she's growing right on track, with each scan a little stronger than the last.</p>
     <p>We're holding onto the God who knit her together in Emily's womb. He knows her, He sees her, and He loves her even more than we do.</p>
-    <div class="row"><button class="btn fill" data-post="2026-12">The latest on Maggie</button><a class="btn" href="https://www.amazon.com/baby-reg/jackson-foster-february-2027-gainesville/3TMQ93DKPDK0Y">Our baby registry</a></div></div>
+    <div class="row"><button class="btn fill" data-post="2027-01">The latest on Maggie</button><a class="btn" href="https://www.amazon.com/baby-reg/jackson-foster-february-2027-gainesville/3TMQ93DKPDK0Y">Our baby registry</a></div></div>
   <div style="display:grid;gap:14px">
     <img class="ph" src="img/maggie-bump.jpg" style="aspect-ratio:4/5" alt="Jackson kissing Emily's cheek as she holds her pregnant belly, in a sunny field with mountains behind them" width="1400" height="1750">
     <img class="ph" src="img/maggie-ultrasound.jpg" style="aspect-ratio:7/6" alt="An ultrasound image of Maggie" width="805" height="691">
@@ -289,7 +289,7 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
     <li><b>Pray for Emily</b><span>For rest, strength, and a healthy body as she carries Maggie.</span></li>
     <li><b>Pray for our hearts</b><span>For the peace that passes all understanding as we prepare for February and a NICU stay.</span></li>
     <li><b>Pray for financial peace</b><span>As we walk through unexpected bills and unexpected things to come. He is our provider!</span></li>
-    <li><b>Pray for A Squad</b><span>As they bring the good news to Nepal!</span></li>
+    <li><b>Pray for A Squad</b><span>For health, unity, and open doors to share Jesus in Thailand!</span></li>
   </ul>
   <div class="row"><span class="serif">AND WE WANT TO PRAY FOR YOU!</span><a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSdQLkeJeewPIgKukVVZiQglPt4fpgoBBI1v8OGh2YiaiV5YvQ/viewform">Send us your prayer requests</a></div>
 </div></section>
@@ -328,8 +328,12 @@ footer{padding:46px 0;font-size:14px;color:var(--soft)} footer .wrap{display:fle
 #reader .body h2{font:400 clamp(26px,3.4vw,34px)/1.2 var(--display);margin:2.2em 0 .8em;padding:12px 18px;background:var(--teal)} #reader .body h2.c1{background:var(--green)}#reader .body h2.c2{background:var(--yellow)}#reader .body h2.c3{background:var(--orchid)}#reader .body h2.c4{background:var(--lav)}#reader .body h2.c5{background:var(--coral)}
 #reader .body ul{margin:0 0 1.2em;padding-left:1.1em} #reader .body li{margin:0 0 .6em}
 #reader .body ol.toc{list-style:none;padding:0;margin:0 0 1.6em} #reader .body ol.toc li{margin:0;padding:10px 16px;text-align:center;font-size:16px;letter-spacing:.04em;background:var(--teal)} #reader .body ol.toc li:nth-child(6n+2){background:var(--green)}#reader .body ol.toc li:nth-child(6n+3){background:var(--yellow)}#reader .body ol.toc li:nth-child(6n+4){background:var(--orchid)}#reader .body ol.toc li:nth-child(6n+5){background:var(--lav)}#reader .body ol.toc li:nth-child(6n){background:var(--coral)}
+#reader .body .pic{width:100%;height:auto;margin:1.8em auto} #reader .body .pic.tall{max-width:520px}
+#reader .body b{font-weight:500} #reader .body blockquote{font:400 clamp(24px,3vw,30px)/1.35 var(--display);margin:1.4em 0;padding:0 0 0 20px;border-left:6px solid var(--coral)}
+#reader .body .tap a{display:inline-block;padding:14px 22px;background:var(--ink);color:#fff;font:400 12.5px/1.4 var(--body);letter-spacing:.16em;text-decoration:none} #reader .body .tap a:hover{background:var(--pine)}
 #reader .orig{display:inline-block;margin-top:10px;font:400 12px var(--body);letter-spacing:.18em;text-transform:uppercase}
 #reader .end{margin-top:50px;border-top:1px solid var(--ink);padding-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+#reader .orig[hidden]{display:none}
 body.reading #site{display:none} body.reading #reader{display:block}
 </style>
 <article id="reader" aria-live="polite"><div class="wrap">
@@ -356,11 +360,14 @@ function show(){const h=location.hash.slice(1),m=h.startsWith('post-')&&POSTS.fi
   $('#rLabel').textContent=m.label;$('#rTitle').textContent=m.title;$('#rWhen').textContent=day(m.date)+' · about '+Math.max(1,Math.round(m.words/230))+' minute read';
   const o=$('#rOrig');if(m.archive){o.href=m.archive;o.hidden=false}else o.hidden=true;
   const B=$('#rBody');B.replaceChildren();let list=null,hc=0;
-  const para=(cls,t)=>{const p=el('p',{cls}),k=/^([A-Z][A-Z0-9 '’&\/+]{2,40})(:| [-–] )/.exec(t);if(k&&cls===''){p.append(el('strong',{text:k[1]+(k[2]===':'?':':'')}),' '+t.slice(k[0].length))}else p.textContent=t;return p};
+  const rich=(e,x)=>{x.forEach(s=>{if(typeof s==='string')return e.append(s);const n=s.b?el('b',{text:s.t}):s.t;e.append(s.href?el('a',{href:s.href},n):n)});return e};
+  const para=(cls,t)=>{if(Array.isArray(t))return rich(el('p',{cls:t.length===1&&t[0].href?'tap':cls}),t);const p=el('p',{cls}),k=/^([A-Z][A-Z0-9 '’&\/+]{2,40})(:| [-–] )/.exec(t);if(k&&cls===''){p.append(el('strong',{text:k[1]+(k[2]===':'?':':'')}),' '+t.slice(k[0].length))}else p.textContent=t;return p};
   m.paras.forEach(([t,x])=>{
     if(t==='toc'||t==='li'){const want=t==='toc'?'OL':'UL';if(!list||list.tagName!==want){list=el(want==='OL'?'ol':'ul',want==='OL'?{cls:'toc'}:{});B.append(list)}
-      const li=el('li');if(t==='li'){const k=/^([A-Z][A-Z0-9 '’&\/+]{2,40})(:| [-–] )/.exec(x);if(k)li.append(el('strong',{text:k[1]+(k[2]===':'?':':'')}),' '+x.slice(k[0].length));else li.textContent=x}else li.textContent=x;list.append(li);return}
+      const li=el('li');if(Array.isArray(x))rich(li,x);else if(t==='li'){const k=/^([A-Z][A-Z0-9 '’&\/+]{2,40})(:| [-–] )/.exec(x);if(k)li.append(el('strong',{text:k[1]+(k[2]===':'?':':'')}),' '+x.slice(k[0].length));else li.textContent=x}else li.textContent=x;list.append(li);return}
     list=null;
+    if(t==='img'){B.append(el('img',{cls:'pic'+(x.h>x.w?' tall':''),src:x.src,alt:x.alt,width:x.w,height:x.h,loading:'lazy'}));return}
+    if(t==='q'){B.append(el('blockquote',{text:x}));return}
     if(t==='h')B.append(el('h2',{cls:'c'+(hc++%6),text:x}));else B.append(para(t==='sh'?'sh':'',x))});
   document.body.classList.add('reading');scrollTo(0,0)}
 addEventListener('hashchange',show);
