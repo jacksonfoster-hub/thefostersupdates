@@ -280,6 +280,7 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
 <style>
 .pray{background:var(--teal)} .pray ul{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 60px}
 .pray li{border-top:1px solid var(--ink);padding-top:14px} .pray li b{display:block;font:500 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px} .pray li span{font:400 17px/1.6 var(--body)}
+.prayed{margin-top:40px;background:#fff;border:2px solid var(--ink);padding:26px 28px;display:flex;gap:14px 28px;flex-wrap:wrap;align-items:center} .prayed[hidden]{display:none} .prayed p{margin:0;flex:1 1 240px} .prayed .num{font:400 30px/1.15 var(--display);flex:0 1 auto} .prayed .btn:disabled{background:var(--green);border-color:var(--green);color:var(--ink);cursor:default}
 .pray .row{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;align-items:center} @media (max-width:700px){.pray ul{grid-template-columns:1fr}}
 </style>
 <section class="pray" id="pray"><div class="wrap"><span class="label">Pray for us</span><h2 style="margin-top:14px">Please stand in the gap for us.</h2>
@@ -291,6 +292,7 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
     <li><b>Pray for financial peace</b><span>As we walk through unexpected bills and unexpected things to come. He is our provider!</span></li>
     <li><b>Pray for A Squad</b><span>As they bring the good news to Nepal!</span></li>
   </ul>
+  <div class="prayed" id="prayed" data-counter=""><button class="btn fill" id="prayed-btn">I prayed today</button><p id="prayed-note" role="status">Prayed for us today? Give it a tap so we know!</p><p class="num" id="prayed-num" hidden></p></div>
   <div class="row"><span class="serif">AND WE WANT TO PRAY FOR YOU!</span><a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSdQLkeJeewPIgKukVVZiQglPt4fpgoBBI1v8OGh2YiaiV5YvQ/viewform">Send us your prayer requests</a></div>
 </div></section>
 
@@ -369,6 +371,21 @@ addEventListener('hashchange',show);
 $('#story-btn').onclick=()=>{if(!POSTS.length)return;const cur=location.hash.slice(6);let p;do{p=POSTS[Math.floor(Math.random()*POSTS.length)]}while(POSTS.length>1&&p.id===cur);location.hash='post-'+p.id};
 const goBack=()=>{location.hash='updates'};$('#another').onclick=()=>$('#story-btn').onclick();$('#back').onclick=goBack;$('#back2').onclick=goBack;
 document.querySelectorAll('[data-post]').forEach(b=>b.onclick=()=>{location.hash='post-'+b.dataset.post});
+{ // "I prayed today": one tap a day per device; the total lives in a small Google Apps Script counter
+  const box=$('#prayed'),btn=$('#prayed-btn'),note=$('#prayed-note'),num=$('#prayed-num'),url=box.dataset.counter;
+  const today=()=>new Date().toLocaleDateString('en-CA'),KEY='prayed-on';
+  const last=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
+  const thanks=()=>{btn.disabled=true;btn.textContent='You prayed today';note.textContent='Thank you for standing in the gap with us! Come back and pray with us tomorrow.'};
+  const total=n=>{if(n>0){num.textContent='Prayed for '+n.toLocaleString('en-US')+(n===1?' time':' times');num.hidden=false}};
+  const ask=async method=>{const r=await fetch(url,{method}),n=(await r.json()).count;if(!r.ok||!Number.isFinite(n))throw Error('counter');return n};
+  if(!url)box.hidden=true;
+  else{
+    if(last()===today())thanks();
+    new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();if(!btn.dataset.busy)ask('GET').then(n=>{if(!btn.dataset.busy)total(n)}).catch(()=>{})}},{rootMargin:'400px'}).observe(box);
+    btn.onclick=async()=>{if(last()===today())return thanks();btn.dataset.busy=1;btn.disabled=true;btn.textContent='One second...';
+      try{const n=await ask('POST');try{localStorage.setItem(KEY,today())}catch{}thanks();total(n)}
+      catch{btn.disabled=false;btn.textContent='I prayed today';note.textContent="That tap didn't go through. Want to try it again?"}};
+  }}
 fetch('posts.json').then(r=>r.json()).then(d=>{POSTS=d;
   ['All',...new Set(d.map(p=>p.date.slice(0,4)))].forEach(y=>{const c=el('button',{cls:'chip',text:y,'aria-pressed':String(y===year)});c.onclick=()=>{year=y;document.querySelectorAll('#years .chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));draw()};$('#years').append(c)});
   draw();show()}).catch(()=>{$('#cards').replaceChildren(el('p',{text:"Our updates didn't load. Please refresh the page."}))});
