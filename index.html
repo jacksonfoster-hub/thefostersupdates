@@ -406,7 +406,7 @@ look.onclick=e=>{const d=e.target.dataset.d;if(d==='0'||e.target===look)look.clo
 look.onkeydown=e=>{if(e.key==='ArrowRight')put(at+1);if(e.key==='ArrowLeft')put(at-1)};
 $('#pl').onclick=()=>reel.scrollBy({left:-innerWidth*.7,behavior:calm?'auto':'smooth'});$('#pr').onclick=()=>reel.scrollBy({left:innerWidth*.7,behavior:calm?'auto':'smooth'});
 /* links like /#maggie: line up again once the fonts have settled */
-{const t=/^#[a-z]+$/.test(location.hash)&&$(location.hash);if(t){let moved=false;['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>moved=true,{once:true,passive:true}));const fix=()=>{if(!moved)t.scrollIntoView({behavior:'instant'})};document.fonts.ready.then(fix);addEventListener('load',()=>setTimeout(fix,60))}}
+{const t=/^#[a-z]+$/.test(location.hash)&&$(location.hash);if(t){let moved=false;['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>moved=true,{once:true,passive:true}));const fix=()=>{if(!moved)t.scrollIntoView({behavior:'instant'})};document.fonts.ready.then(fix);const ro=new ResizeObserver(fix);ro.observe($('#site'));addEventListener('load',()=>{fix();setTimeout(()=>{fix();ro.disconnect()},2000)})}}
 /* ---- round two: the big moments ---- */
 const HUES=['#8FD0C5','#B8E191','#FFF59A','#DFA3D7','#DDCBFF','#FF9384'],rnd=(a,b)=>a+Math.random()*(b-a);
 /* the wordmark rises from behind the mountains */
