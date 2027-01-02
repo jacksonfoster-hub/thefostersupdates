@@ -89,8 +89,9 @@ body.scrolled .top,body.reading .top{background:#fff} body.scrolled .menu-btn,bo
 .maggie .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
 .maggie .txt{grid-column:1/span 5;padding-top:clamp(28px,4vw,64px)} .maggie .txt p{margin:0 0 20px} .maggie .due{font:400 clamp(28px,2.6vw,40px)/1.1 var(--display)} .maggie .row{margin-top:30px}
 .maggie .shots{grid-column:7/-1;position:relative;margin:clamp(-100px,-6.4vw,-30px) calc(-1*var(--pad)) 0 0} .maggie .shots>img:first-child{width:100%;height:auto}
-.maggie .shots .scan{height:auto;position:absolute;left:-16%;bottom:-3%;width:44%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:8px solid var(--lav)}
+.maggie .shots .scan{height:auto;object-position:42% 50%;position:absolute;left:-16%;bottom:-3%;width:44%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:8px solid var(--lav)}
 @media (max-width:860px){.maggie .txt,.maggie .shots{grid-column:1/-1}.maggie .shots{order:-1;margin:-14px calc(-1*var(--pad)) 40px 0}.maggie .shots .scan{left:-5%}}
+.maggie .good,.maggie .next2{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px clamp(20px,2.4vw,40px);margin-top:clamp(64px,8vw,130px)} .maggie .next2{margin-top:clamp(48px,6vw,90px)} .maggie .good h3,.maggie .next2 h3{grid-column:1/span 5;font-size:clamp(40px,4.6vw,72px)} .maggie .good ul,.maggie .next2>div{grid-column:7/-1;margin:0;padding:0;list-style:none} .maggie .good li{border-top:1px solid var(--ink);padding:20px 0 24px;font:400 clamp(25px,2.3vw,34px)/1.2 var(--display)} .maggie .next2 p{margin:0 0 16px} .maggie .asof{font-size:16px} @media (max-width:860px){.maggie .good h3,.maggie .next2 h3,.maggie .good ul,.maggie .next2>div{grid-column:1/-1}}
 
 .work .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)} .work h2{font-size:clamp(42px,5vw,78px);line-height:1}
 .work .l{grid-column:1/span 5} .work .l>div{position:sticky;top:110px} .work .l img{margin-top:36px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}
@@ -196,12 +197,17 @@ footer{background:var(--sand);padding:clamp(50px,7vw,100px) 0 36px} footer p{fon
   </div></section>
 
 <section class="maggie" id="maggie"><div class="wrap"><h2 class="rise">Meet Maggie!</h2><div class="cols">
-  <div class="txt rv"><p class="due">Due February 28, 2027</p><p class="big">Before anything else, we want you to know her name. She's kicking up a storm, and every kick is a reminder that she's here and she's fighting.</p>
-    <p>The doctors are telling us some pretty hard things, and we expect a NICU stay after she's born. There's been real good news too! Her heart is completely healthy, her kidneys look great, and she's growing right on track, with each scan a little stronger than the last.</p>
-    <p>We're holding onto the God who knit her together in Emily's womb. He knows her, He sees her, and He loves her even more than we do.</p>
-    <div class="row"><button class="btn fill" data-post="2027-01">The latest on Maggie</button><a class="btn" href="https://www.amazon.com/baby-reg/jackson-foster-february-2027-gainesville/3TMQ93DKPDK0Y">Our baby registry</a></div></div>
-  <div class="shots"><img src="img/maggie-bump.jpg" alt="Jackson kissing Emily's cheek as she holds her pregnant belly, in a sunny field with mountains behind them" width="1400" height="1749" loading="lazy"><img class="scan" data-par="-.09" src="img/maggie-ultrasound.jpg" alt="An ultrasound image of Maggie" width="805" height="691" loading="lazy"></div>
-</div></div></section>
+  <div class="txt rv"><p class="due">Due February 28, 2027</p>
+    <p class="big">Our Maggie Moo! She's growing super well, she's already 3 lbs 14 oz, and we're about <span id="wks">8</span> weeks from meeting her. Maybe even less! PRAISE GOD!</p>
+    <p>On December 16 we found out that Maggie has something called cri du chat syndrome (say it "cree doo shah"). It means a piece of her fifth chromosome is missing. It's rare, and it looks different for every child, so there's a lot about Maggie that we'll only learn by getting to know her.</p>
+    <p>Honestly? There are definitely high moments, and there are definitely really low moments. But she is still our Maggie Moo. She is still fearfully and wonderfully made. The God who knit her together in Emily's womb was not surprised by those test results, and He loves her even more than we do.</p>
+    <div class="row"><button class="btn fill" data-post="2027-01">Read the whole update</button><a class="btn" href="https://www.amazon.com/baby-reg/jackson-foster-february-2027-gainesville/3TMQ93DKPDK0Y">Our baby registry</a></div></div>
+  <div class="shots"><img src="img/maggie-bump.jpg" alt="Jackson kissing Emily's cheek as she holds her pregnant belly, in a sunny field with mountains behind them" width="1400" height="1749" loading="lazy"><img class="scan" data-par="-.09" src="img/letters/2027-01-05-ultrasound.jpg" alt="Ultrasound of baby Maggie" width="1094" height="786" loading="lazy"></div>
+</div>
+<div class="good"><h3>There is SO much good news to thank God for!</h3>
+  <ul><li>Her heart looks healthy!</li><li>Her kidneys, spine, arms, and legs all look normal.</li><li>Part of her liver is growing outside her belly in a little sac (it's called an omphalocele), and it's not as big as the doctors were expecting!</li><li>Kids with cri du chat are often described as happy, social, and affectionate. We can't WAIT to see that smile.</li></ul></div>
+<div class="next2"><h3>What's next?</h3><div><p class="big">In January, our doctors, the baby doctors, the surgeon, and the children's hospital team are all sitting down together to talk about where and when Maggie will be born, and how long she'll be in the NICU. Then we meet with neurology on January 20.</p><p class="asof">Last updated January 2, 2027</p></div></div>
+</div></section>
 
 <section class="work" id="work"><div class="wrap"><div class="cols">
   <div class="l"><div><h2 class="rise">It's a calling, a ministry, a way to serve the Lord with everything we have.</h2><img class="rv" src="img/squad-sunrise.jpg" alt="The squad standing arm in arm on a mountaintop at sunrise" width="724" height="1086" loading="lazy"></div></div>
@@ -397,6 +403,8 @@ pics.forEach((p,i)=>p.parentElement.onclick=()=>{put(i);look.showModal()});
 look.onclick=e=>{const d=e.target.dataset.d;if(d==='0'||e.target===look)look.close();else if(d)put(at+ +d)};
 look.onkeydown=e=>{if(e.key==='ArrowRight')put(at+1);if(e.key==='ArrowLeft')put(at-1)};
 $('#pl').onclick=()=>reel.scrollBy({left:-innerWidth*.7,behavior:calm?'auto':'smooth'});$('#pr').onclick=()=>reel.scrollBy({left:innerWidth*.7,behavior:calm?'auto':'smooth'});
+/* weeks until Maggie's due date, so the line never goes stale */
+{const w=Math.round((new Date('2027-02-28T12:00:00-05:00')-new Date())/6048e5);if(w>=2)$('#wks').textContent=w}
 /* ---- round two: the big moments ---- */
 const HUES=['#8FD0C5','#B8E191','#FFF59A','#DFA3D7','#DDCBFF','#FF9384'],rnd=(a,b)=>a+Math.random()*(b-a);
 /* the wordmark rises from behind the mountains */
