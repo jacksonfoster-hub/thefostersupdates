@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Fosters</title>
+<title>The Fosters | Missionaries with Adventures in Missions and The World Race</title>
 <meta name="description" content="Jackson and Emily Foster, full-time missionaries with Adventures in Missions and The World Race. Read our updates, see how support is going, and find ways to pray and give.">
 <meta property="og:title" content="The Fosters">
 <meta property="og:description" content="Updates, prayer requests and ways to partner with Jackson and Emily Foster, missionaries with Adventures in Missions.">
@@ -13,245 +13,240 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://thefostersupdates.org/">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://thefostersupdates.org/">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <link rel="icon" type="image/png" sizes="512x512" href="img/icon.png?v=2">
 <link rel="apple-touch-icon" href="img/icon-180.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Fosters","url":"https://thefostersupdates.org/","description":"Updates, prayer requests and ways to partner with Jackson and Emily Foster, missionaries with Adventures in Missions."}</script>
 <style>
-:root{ /* white page, ink text, one quiet pine accent; the photos carry the color. Light serif set very large, small tracked sans for labels. */
-  --bg:#FFFFFF; --ink:#1B1B19; --soft:#6F6F69; --line:#E4E2DC; --sand:#F5F2EC; --pine:#22382D;
-  --teal:#8FD0C5; --green:#B8E191; --yellow:#FFF59A; --orchid:#DFA3D7; --lav:#DDCBFF; --coral:#FF9384;
-  --display:"Cormorant Garamond","Iowan Old Style",Georgia,serif; --body:"Jost","Helvetica Neue",system-ui,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--body);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block} a{color:inherit}
-.ph{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;align-self:start}
-h1,h2,h3{font-family:var(--display);font-weight:300;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(38px,5.4vw,64px)} .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px)} .narrow{max-width:760px}
-.label{font:400 12px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
-.serif{font:400 19px/1.7 var(--body)}
-.btn{display:inline-block;padding:14px 26px;font:400 12.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
-.btn:hover,.btn.fill{background:var(--ink);color:#fff} .btn.fill:hover{background:var(--pine);border-color:var(--pine)}
+:root{--bg:#FFFFFF;--ink:#1B1B19;--soft:#5F5F59;--line:#E4E2DC;--sand:#F5F2EC;--pine:#22382D;
+  --teal:#8FD0C5;--green:#B8E191;--yellow:#FFF59A;--orchid:#DFA3D7;--lav:#DDCBFF;--coral:#FF9384;
+  --display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--body:"Jost","Helvetica Neue",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,84px);--ease:cubic-bezier(.2,.75,.2,1);color-scheme:light}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block} a{color:inherit} button{font-family:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(50px,8.6vw,132px);line-height:.94} h3{font-size:clamp(34px,3.6vw,52px)}
+p{text-wrap:pretty} .wrap{max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(76px,10vw,160px) 0;position:relative} [id]{scroll-margin-top:58px}
+.label{font:400 12px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)} .when{font-size:15px}
+.big{font-size:clamp(20px,1.7vw,24px);line-height:1.5}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{--fill:var(--yellow);position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;font:400 13px/1.2 var(--body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;text-align:center;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:color .25s}
+.btn::before{content:"";position:absolute;z-index:-1;left:var(--mx,50%);top:var(--my,50%);width:0;height:0;border-radius:50%;background:var(--fill);transform:translate(-50%,-50%);transition:width .5s var(--ease),height .5s var(--ease)}
+.btn.fill{background:var(--ink);color:#fff} .btn.fill:hover{color:var(--ink)}
+@media (hover:hover){.btn:hover::before{width:760px;height:760px}}
+.btn:active{transform:scale(.98)}
 :focus-visible{outline:2px solid var(--pine);outline-offset:3px}
-section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* their rainbow stripe, now a line that fills as you read */
 .stripe{display:grid;grid-template-columns:repeat(6,1fr);height:10px} .stripe i:nth-child(1){background:var(--teal)}.stripe i:nth-child(2){background:var(--green)}.stripe i:nth-child(3){background:var(--yellow)}.stripe i:nth-child(4){background:var(--orchid)}.stripe i:nth-child(5){background:var(--lav)}.stripe i:nth-child(6){background:var(--coral)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+#progress{position:fixed;inset:0 0 auto;z-index:20;height:6px;clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
+
+.top{position:fixed;inset:0 0 auto;z-index:10;transition:background .3s}
+.top .wrap{display:flex;align-items:center;gap:clamp(10px,2.4vw,34px);height:70px}
+.top .name{font:500 27px/1 var(--display);text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:30px;font:400 13px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap} .top nav a{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 6px)/0 1px no-repeat;transition:background-size .35s var(--ease)} .top nav a:hover{background-size:100% 1px}
+.top .btn{min-height:44px;padding:10px 20px} .top .give-btn{background:var(--coral);border-color:var(--coral)} .top .menu-btn{background:#fff;border-color:#fff}
+body.scrolled .top,body.reading .top{background:#fff} body.scrolled .menu-btn,body.reading .menu-btn{border-color:var(--ink)}
+@media (max-width:900px){.top nav{display:none}} @media (max-width:420px){.top .btn{padding:10px 14px;letter-spacing:.1em}.top .name{font-size:24px}}
+
+#menu{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;color:var(--ink)}
+#menu[open]{display:grid;grid-template-rows:70px 1fr} #menu .bar{display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad)} #menu .bar b{font:500 27px/1 var(--display)}
+#menu nav{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;min-height:0;overflow:auto}
+#menu nav a{display:flex;align-items:flex-end;padding:clamp(14px,2vw,30px);font:400 clamp(28px,4vw,62px)/.95 var(--display);letter-spacing:-.015em;text-decoration:none;background:var(--c);transition:padding .35s var(--ease);animation:rise .5s var(--ease) both;animation-delay:calc(var(--i)*35ms)}
+#menu nav a:hover,#menu nav a:focus-visible{padding-bottom:clamp(34px,5vw,72px)} #menu nav a:focus-visible{outline-offset:-6px} #menu nav a:nth-child(1),#menu nav a:nth-child(6){grid-column:span 2}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@media (max-width:760px){#menu nav{grid-template-columns:1fr 1fr}#menu nav a:nth-child(6){grid-column:auto}#menu nav a:last-child{grid-column:span 2}}
+
+/* top photo: sky, wordmark, then the mountains and the two of us in front */
+.hero{padding:0;height:100svh;min-height:600px;max-height:1180px;overflow:hidden;background:#9db6cb}
+.hero .layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 64%}
+.hero h1{position:absolute;left:0;right:0;top:clamp(96px,17svh,210px);padding:0 var(--pad);will-change:transform} .hero h1 img{width:100%;height:auto;max-width:1500px;margin:0 auto}
+.hero .foot{position:absolute;inset:auto 0 0;padding:140px 0 clamp(24px,4vw,52px);color:#fff;background:linear-gradient(transparent,rgba(27,20,8,.78))}
+.hero .foot .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:24px} .hero .foot p{margin:0;font:400 clamp(25px,2.5vw,38px)/1.12 var(--display);max-width:15em}
+.hero .btn{border-color:#fff;color:#fff} .hero .btn:hover{color:var(--ink)} .hero .btn.fill{background:#fff;color:var(--ink)}
+@media (max-width:1000px){.hero .foot .wrap{display:block}.hero .foot p{margin-bottom:16px}}
+@media (max-width:760px){.hero .layer{object-position:50% 100%}.hero h1{top:86px}.hero h1 img{width:min(100%,37svh*1.63)}.hero .foot .wrap{display:block}.hero .foot p{margin-bottom:16px}.hero .foot .row{flex-wrap:nowrap;gap:8px}.hero .foot .btn{flex:1;padding:12px 8px;letter-spacing:.08em}}
+
+.hi .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:end}
+.hi .lit{font:400 clamp(38px,5.7vw,88px)/1.02 var(--display);letter-spacing:-.015em;margin:0} .lit span{transition:opacity .35s} .js .lit span:not(.on){opacity:.16}
+.hi .who{margin:0 0 26px} @media (max-width:860px){.hi .wrap{grid-template-columns:1fr}}
+
+.story{background:var(--green);padding-bottom:0} .story .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px);margin-top:clamp(36px,5vw,80px)}
+.story .pic{grid-column:1/span 7;margin-left:calc(-1*var(--pad));overflow:hidden;align-self:start} .pic img,.par{width:100%;height:auto}
+.story .txt{grid-column:8/-1} .story .txt p{margin:0 0 20px}
+@media (max-width:860px){.story .pic,.story .txt{grid-column:1/-1}.story .pic{margin-right:calc(-1*var(--pad))}}
+.years{display:flex;height:clamp(380px,48vw,640px);margin-top:clamp(56px,8vw,120px)}
+.years button{all:unset;box-sizing:border-box;position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;transition:flex-grow .7s var(--ease)} .years button[aria-pressed=true]{flex-grow:4.4} .years button:focus-visible{outline:3px solid #fff;outline-offset:-7px}
+.years img{width:100%;height:100%;object-fit:cover;filter:saturate(.35) brightness(.8);transition:filter .5s} .years button[aria-pressed=true] img{filter:none}
+.years span{position:absolute;left:clamp(8px,1.5vw,24px);bottom:14px;color:#fff;font:400 clamp(21px,2.6vw,38px)/1 var(--display);text-shadow:0 1px 14px rgba(0,0,0,.65);transition:font-size .5s var(--ease)} .years button[aria-pressed=true] span{font-size:clamp(58px,9vw,140px)}
+
+.maggie{background:var(--lav)} .maggie h2{font-size:clamp(66px,14.6vw,232px);position:relative;z-index:2;white-space:nowrap;letter-spacing:-.03em}
+.maggie .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+.maggie .txt{grid-column:1/span 5;padding-top:clamp(28px,4vw,64px)} .maggie .txt p{margin:0 0 20px} .maggie .due{font:400 clamp(28px,2.6vw,40px)/1.1 var(--display)} .maggie .row{margin-top:30px}
+.maggie .shots{grid-column:7/-1;position:relative;margin:clamp(-100px,-6.4vw,-30px) calc(-1*var(--pad)) 0 0} .maggie .shots>img:first-child{width:100%;height:auto}
+.maggie .shots .scan{height:auto;position:absolute;left:-16%;bottom:-7%;width:44%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:8px solid var(--lav)}
+@media (max-width:860px){.maggie .txt,.maggie .shots{grid-column:1/-1}.maggie .shots{order:-1;margin:-14px calc(-1*var(--pad)) 40px 0}.maggie .shots .scan{left:-5%}}
+
+.work .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)} .work h2{font-size:clamp(42px,5vw,78px);line-height:1}
+.work .l{grid-column:1/span 5} .work .l>div{position:sticky;top:110px} .work .l img{margin-top:36px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}
+.work .r{grid-column:7/-1;margin-right:calc(-1*var(--pad))} .work .r div{padding:clamp(34px,4.4vw,70px) var(--pad) clamp(34px,4.4vw,70px) clamp(24px,4vw,64px)} .work .r h3{font-size:clamp(40px,4.6vw,70px);margin-bottom:22px} .work .r p{margin:0 0 14px}
+.work .r div:nth-child(1){background:var(--orchid)}.work .r div:nth-child(2){background:var(--teal);margin-left:clamp(-90px,-6vw,0px)}.work .r div:nth-child(3){background:var(--yellow)}
+@media (max-width:860px){.work .l,.work .r{grid-column:1/-1}.work .l>div{position:static}.work .r{margin:20px calc(-1*var(--pad)) 0}.work .r div:nth-child(n){margin:0;padding:40px var(--pad)}}
+.verse{font:400 clamp(38px,6vw,92px)/1.02 var(--display);letter-spacing:-.015em;margin:clamp(70px,10vw,150px) 0 16px;max-width:15em} cite{font:400 16px var(--body);font-style:normal;color:var(--soft)}
+
+.gospel{padding-top:0} .gospel .open{max-width:34ch;margin:28px 0 clamp(40px,6vw,80px)}
+.stack div{position:sticky;top:calc(70px + var(--n)*16px);min-height:min(68svh,620px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px clamp(20px,2.4vw,40px);align-content:space-between;padding:clamp(26px,4vw,60px) var(--pad);background:var(--c);border-top:1px solid rgba(27,27,25,.25)}
+.stack h3{grid-column:1/-1;font-size:clamp(60px,13vw,206px);letter-spacing:-.03em;line-height:.86} .stack p{grid-column:7/-1;margin:0;font-size:clamp(20px,2vw,29px);line-height:1.42}
+@media (max-width:860px){.stack p{grid-column:1/-1}.stack div{min-height:52svh}}
+.gospel .end{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px clamp(20px,2.4vw,40px)} .gospel .end>div:first-child{grid-column:1/-1} .gospel .end .inv{grid-column:7/-1} .inv p{margin:0 0 28px} @media (max-width:860px){.gospel .end .inv{grid-column:1/-1}}
+
+.give{background:var(--yellow)} .give h2{font-size:clamp(46px,7vw,108px);max-width:11em}
+.goal{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:30px 0 0} .goal strong{font-weight:500;background:var(--coral);padding:7px 18px;border-radius:99px}
+.meter{margin-top:clamp(40px,6vw,90px)} .meter .n{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0} .meter b{font:400 clamp(92px,19vw,300px)/.8 var(--display);letter-spacing:-.04em;font-variant-numeric:lining-nums tabular-nums} .meter small{font:400 clamp(28px,3.4vw,52px)/1 var(--display);font-variant-numeric:lining-nums}
+.track{display:flex;height:clamp(44px,5vw,70px);background:#fff;border:2px solid var(--ink);margin:clamp(26px,3vw,46px) 0 12px;overflow:hidden} .track i{height:100%;background:var(--coral);width:70%;transition:width 1.6s var(--ease)} .track u{height:100%;width:0;background:var(--ink);transition:width .6s var(--ease)} .js .track:not(.in) i{width:0}
+.scale{display:flex;justify-content:space-between;font-size:16px}
+.give .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,110px);margin-top:clamp(44px,6vw,90px);align-items:start} @media (max-width:860px){.give .cols{grid-template-columns:1fr}.give .ways{order:-1}}
+.ways h3{margin-bottom:20px} .amts{display:grid;grid-template-columns:repeat(4,1fr)} .amts button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:clamp(20px,2.4vw,36px) 4px;font:400 clamp(32px,3.6vw,54px)/1 var(--display);font-variant-numeric:lining-nums;background:var(--c);transition:background .25s,color .25s,transform .35s var(--ease)} .amts button:hover{transform:translateY(-6px)} .amts button[aria-pressed=true]{background:var(--ink);color:#fff} .amts button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.does{min-height:3.1em;margin:22px 0 18px} .ways .btn{width:100%} .other{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px} @media (max-width:520px){.other{grid-template-columns:1fr}} .fine{font-size:15px;line-height:1.55;margin:20px 0 0}
+.news{background:#fff;padding:clamp(24px,3vw,44px);margin-bottom:36px} .news p{margin:14px 0 0} .whyus p{margin:14px 0 0} details summary{cursor:pointer;margin-top:18px;text-decoration:underline;text-underline-offset:5px} 
+.goes{margin-top:clamp(70px,9vw,140px)} .goes>h3{font-size:clamp(46px,7vw,108px);line-height:.96} .g3{display:grid;grid-template-columns:1.35fr 1fr 1fr;margin:clamp(30px,4vw,60px) calc(-1*var(--pad)) 0} .g3 div{padding:clamp(30px,3.4vw,56px) clamp(22px,2.6vw,42px) clamp(44px,5vw,80px);background:var(--c)} .g3 div:first-child{padding-left:var(--pad)} .g3 h3{margin-bottom:16px} .g3 p{margin:0} .goes .why{max-width:34em;margin:clamp(36px,5vw,70px) 0 0} @media (max-width:860px){.g3{grid-template-columns:1fr}.g3 div{padding-left:var(--pad)}}
+
+.thanks{background:var(--coral);overflow:hidden} .thanks h2{font-size:min(15.6vw,350px);white-space:nowrap;letter-spacing:-.045em;line-height:.8;text-align:center;margin:0 calc(-1*var(--pad))} .thanks .t{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(28px,5vw,90px);margin-top:clamp(40px,6vw,90px)} .thanks .t p{margin:0} .thanks .t p:first-child{grid-column:1/-1;font:400 clamp(30px,4vw,62px)/1.08 var(--display);margin-bottom:20px;max-width:18em} @media (max-width:760px){.thanks .t{grid-template-columns:1fr}}
+
+.updates h2{max-width:8em} .updates .intro{margin:24px 0 0} .tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:clamp(32px,4vw,56px) 0 24px} .tools input{flex:1 1 240px;min-height:52px;border:0;border-bottom:1px solid var(--ink);background:none;font:400 19px var(--body);color:var(--ink);padding:0 2px;border-radius:0} .tools input::placeholder{color:var(--soft);opacity:1}
+.chips{display:flex} .chip{min-height:52px;border:1px solid var(--ink);margin-left:-1px;background:transparent;padding:8px 18px;font:400 15px var(--body);cursor:pointer;transition:background .2s} .chip:hover{background:var(--yellow)} .chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.lead{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1.1fr 1fr;width:100%;background:var(--teal)} .lead .im{overflow:hidden;min-height:clamp(300px,38vw,560px);position:relative} .lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%;transition:transform 1.1s var(--ease)} .lead:hover img{transform:scale(1.045)} .lead .c{padding:clamp(26px,4vw,64px);display:flex;flex-direction:column;gap:18px;justify-content:flex-end} .lead h3{font-size:clamp(44px,5.6vw,88px);line-height:.95} .lead p{margin:0} .lead .more{text-decoration:underline;text-underline-offset:5px} .lead.solo{grid-template-columns:1fr} @media (max-width:760px){.lead{grid-template-columns:1fr}}
+.item{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr) 30px;gap:20px;align-items:baseline;width:100%;padding:24px 18px 24px 0;border-bottom:1px solid var(--ink);background:linear-gradient(var(--c),var(--c)) 0 100%/100% 0 no-repeat;transition:background-size .35s var(--ease),padding .35s var(--ease)} .item h3{font-size:clamp(28px,3vw,44px);line-height:1.04} .item .go{font-size:24px;text-align:right}
+.item:hover,.item:focus-visible{background-size:100% 100%;padding-left:18px} .lead:focus-visible,.item:focus-visible{outline:2px solid var(--pine);outline-offset:3px} @media (max-width:640px){.item{grid-template-columns:minmax(0,1fr) 24px;gap:4px 12px}.item .when{grid-column:1/-1}} .allbtn{margin-top:32px}
+
+.squad h2{margin-bottom:clamp(32px,4.5vw,70px)} .squad .band{height:clamp(300px,56vw,820px);overflow:hidden} .squad .band img{width:100%;height:116%;object-fit:cover;object-position:50% 70%}
+.route{list-style:none;margin:0;padding:84px 0 20px;display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));position:relative;overflow-x:auto;scrollbar-width:none} .route li{position:relative;text-align:center}
+.route li::before{content:"";position:absolute;top:60px;left:-50%;width:100%;height:3px;background:var(--line)} .route li:first-child::before{display:none} .route li.done::before,.route li.now::before{background:var(--teal)}
+.route .flag{font-size:38px;line-height:1;display:block} .route .dot{display:block;width:19px;height:19px;border-radius:50%;margin:14px auto 12px;background:#fff;border:3px solid var(--line);position:relative} .route li.done .dot{background:var(--teal);border-color:var(--teal)} .route li.now .dot{background:var(--coral);border-color:var(--coral);animation:pulse 2s infinite} @keyframes pulse{from{box-shadow:0 0 0 0 rgba(255,147,132,.7)}to{box-shadow:0 0 0 16px rgba(255,147,132,0)}}
+.route .name{font-size:17px} .route li.now .name{font-weight:500} .route .tag{position:absolute;top:-44px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;font-size:14px;line-height:1;padding:9px 12px;display:none} .route li.now .tag{display:block}
+.squad .b{display:grid;grid-template-columns:1fr 1fr;gap:30px clamp(28px,5vw,90px);margin-top:50px;align-items:end} .squad .b p{margin:0 0 24px} .squad .next{font:400 clamp(32px,3.8vw,58px)/1.04 var(--display);margin:0!important} .next span{display:block;font:400 18px/1.5 var(--body);margin-bottom:10px} @media (max-width:760px){.squad .b{grid-template-columns:1fr}}
+
+.photos{padding-top:0;overflow:hidden} .photos .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px} .arrows{display:flex;gap:8px} .arrows button{width:54px;height:54px;border:1px solid var(--ink);background:none;font-size:22px;cursor:pointer;transition:background .2s} .arrows button:hover{background:var(--yellow)}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--pad);padding:34px var(--pad) 10px;scrollbar-width:none} .reel::-webkit-scrollbar,.route::-webkit-scrollbar{display:none}
+.reel button{all:unset;cursor:zoom-in;flex:none;scroll-snap-align:start;height:clamp(340px,44vw,600px);aspect-ratio:3/4;overflow:hidden} .reel button.wide{aspect-ratio:4/3} .reel img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)} .reel button:hover img{transform:scale(1.05)} .reel button:focus-visible{outline:3px solid var(--pine);outline-offset:3px} @media (max-width:600px){.reel button.wide{aspect-ratio:1}}
+#look{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(18,18,16,.95)} #look[open]{display:grid;place-items:center} #look img{max-width:92vw;max-height:80dvh;width:auto;height:auto} #look div{position:absolute;bottom:20px;display:flex;gap:8px} #look .btn{background:#fff;border-color:#fff}
+
+.pray{background:var(--teal)} .pray ul{list-style:none;padding:0;margin:clamp(40px,6vw,90px) 0 0} .pray li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px clamp(20px,4vw,80px);align-items:baseline;border-top:1px solid var(--ink);padding:24px 0} .pray li b{font:400 clamp(34px,4.4vw,68px)/1 var(--display);letter-spacing:-.015em} @media (max-width:760px){.pray li{grid-template-columns:1fr}} .pray .you{margin-top:clamp(40px,5vw,80px);display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between} .pray .you span{font:400 clamp(32px,4vw,60px)/1 var(--display)}
+
+.contact{padding:0} .contact .cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)} .contact .side{position:relative;min-height:460px;overflow:hidden} .contact .side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%} .contact .say{padding:clamp(60px,8vw,130px) var(--pad)} .contact h2{font-size:clamp(46px,6vw,92px)} .contact .lede{margin:28px 0 0;max-width:34em}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:44px 0 36px} .people img{width:clamp(130px,13vw,190px);height:auto;aspect-ratio:1;border-radius:50%;border:8px solid var(--coral);margin-bottom:18px;transition:transform .6s var(--ease)} .people div:hover img{transform:scale(1.05) rotate(-3deg)} .people div:nth-child(2) img{border-color:var(--teal)} .people h3{margin-bottom:10px} .people a{display:block;overflow-wrap:anywhere;text-underline-offset:4px;text-decoration-color:var(--line);padding:3px 0} @media (max-width:860px){.contact .cols{grid-template-columns:1fr}} @media (max-width:520px){.people{grid-template-columns:1fr}}
+
+footer{background:var(--sand);padding:clamp(50px,7vw,100px) 0 36px} footer p{font:400 clamp(30px,4vw,60px)/1.05 var(--display);margin:0 0 40px} footer nav{display:flex;gap:10px 30px;flex-wrap:wrap;margin-top:34px} footer nav a{text-underline-offset:5px;padding:6px 0}
+
+/* words and photos ease in as you reach them */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)} .js .rv.in{opacity:1;transform:none}
+.js h2.rise{clip-path:inset(0 -10% 100% -10%);transform:translateY(40%);transition:clip-path 1s var(--ease),transform 1s var(--ease)} .js h2.rise.in{clip-path:inset(-20% -10% -30% -10%);transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv,.js h2.rise,.js .lit span:not(.on){opacity:1;transform:none;clip-path:none}}
 </style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-
-<style>
-.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.top b{font:400 24px var(--display)} .top nav{display:flex;gap:26px;font:400 12px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap} .top nav a{text-decoration:none} .top nav a:hover{color:var(--soft)}
-.top .btn{padding:10px 18px} @media (max-width:1120px){.top nav{display:none}}
-</style>
-<div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<header class="top"><div class="wrap"><a href="#home" style="text-decoration:none"><b>The Fosters</b></a>
-  <nav aria-label="Sections"><a href="#story">Our story</a><a href="#maggie">Maggie</a><a href="#work">What we do</a><a href="#gospel">The good news</a><a href="#updates">Updates</a><a href="#squad">The field</a><a href="#pray">Pray</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="#give" style="background:var(--coral);border-color:var(--coral)">Give</a></div></header>
+<div class="stripe" id="progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="top"><div class="wrap"><a class="name" href="#home">The Fosters</a>
+  <nav aria-label="Main"><a href="#story">Our story</a><a href="#gospel">The good news</a><a href="#updates">Updates</a></nav>
+  <a class="btn give-btn" href="#give">Give</a><button class="btn menu-btn" id="menu-btn" aria-haspopup="dialog">Menu</button></div></header>
+<dialog id="menu" aria-label="Menu"><div class="bar"><b>The Fosters</b><button class="btn" id="menu-x">Close</button></div>
+  <nav aria-label="All sections"><a href="#story" style="--c:var(--green);--i:0">Our story</a><a href="#maggie" style="--c:var(--lav);--i:1">Maggie</a><a href="#work" style="--c:var(--orchid);--i:2">What we do</a><a href="#gospel" style="--c:var(--teal);--i:3">The good news</a><a href="#give" style="--c:var(--yellow);--i:4">Give</a><a href="#updates" style="--c:var(--coral);--i:5">Updates</a><a href="#squad" style="--c:var(--green);--i:6">The field</a><a href="#photos" style="--c:var(--lav);--i:7">Photos</a><a href="#pray" style="--c:var(--teal);--i:8">Pray</a><a href="#contact" style="--c:var(--orchid);--i:9">Contact</a></nav></dialog>
 
 <main id="site">
-<style>
-.hero{padding:clamp(44px,7vw,90px) 0 clamp(56px,8vw,100px)}
-.hero h1{margin:0 0 22px} .hero h1 img{width:100%;height:auto;max-width:1040px;margin:0 auto}
-.hero .label{display:block;margin-bottom:24px} .hero .sub{margin-bottom:clamp(30px,5vw,56px)}
-.trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.hero .who{max-width:58ch;margin:clamp(34px,5vw,56px) auto 0;font:400 19px/1.7 var(--body)} .hero .lede{font:300 clamp(28px,3.6vw,44px)/1.2 var(--display);max-width:26ch;margin:26px auto 30px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-@media (max-width:640px){.trip{grid-template-columns:1fr 1fr}.trip img:last-child{display:none}}
-</style>
-<section class="hero center" id="home"><div class="wrap">
-  <h1><img src="img/logo.png" alt="On Mission with the Fosters" width="1361" height="94"></h1>
-  <span class="label">Jackson, Emily &amp; Maggie · Gainesville, Georgia</span>
-  <div class="sub"><a class="btn fill" href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Subscribe for updates</a></div>
-  <div class="trip">
-    <img class="ph" src="img/us-dover.jpg" style="object-position:50% 78%" alt="Jackson and Emily hugging on a clifftop path above the sea" width="724" height="1086">
-    <img class="ph" src="img/us-bump-field.jpg" alt="Jackson and Emily leaning their heads together in a sunny field, Emily showing her pregnant belly, with mountains behind them" width="1200" height="1500">
-    <img class="ph" src="img/us-tetons.jpg" style="object-position:50% 45%" alt="Jackson and Emily smiling together in front of the Teton mountains at sunrise" width="749" height="1048">
-  </div>
-  <p class="who">Hi! We're the Fosters. We're Jackson and Emily, full-time missionaries with <a href="https://www.adventures.org/" style="text-decoration:none">Adventures in Missions</a> and The World Race, living in Gainesville, Georgia. We met on the mission field in 2022, got married in October 2025, and in February we become a party of three!</p>
-  <p class="lede">We're passionate about seeing people encounter Jesus and step boldly into the call He's placed on their lives.</p>
-  <div class="cta"><a class="btn fill" href="#give">Join our support team</a><a class="btn" href="#updates">Read our updates</a></div>
+<section class="hero" id="home">
+  <img class="layer" src="img/hero-back.jpg" alt="Jackson and Emily leaning their heads together in a sunny field, Emily showing her pregnant belly, with mountains behind them" width="1700" height="2125" fetchpriority="high">
+  <h1 id="mark"><picture><source media="(max-width:760px)" srcset="img/wordmark-stack.webp" width="1000" height="614"><img src="img/wordmark.webp" alt="On Mission with the Fosters" width="2714" height="181"></picture></h1>
+  <img class="layer" src="img/hero-front.webp" srcset="img/hero-front-s.webp 1000w, img/hero-front.webp 1700w" sizes="(max-width:760px) 80svh, 100vw" alt="" width="1700" height="2125">
+  <div class="foot"><div class="wrap"><p>Jackson, Emily &amp; Maggie<br>Gainesville, Georgia</p>
+    <div class="row"><a class="btn fill" href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Subscribe for updates</a><a class="btn" href="#give">Join our support team</a></div></div></div>
+</section>
+
+<section class="hi"><div class="wrap">
+  <p class="lit" id="lit">We're passionate about seeing people encounter Jesus and step boldly into the call He's placed on their lives.</p>
+  <div class="rv"><p class="who big">Hi! We're the Fosters. We're Jackson and Emily, full-time missionaries with <a href="https://www.adventures.org/">Adventures in Missions</a> and The World Race, living in Gainesville, Georgia. We met on the mission field in 2022, got married in October 2025, and in February we become a party of three!</p><a class="btn" href="#updates">Read our updates</a></div>
 </div></section>
 
-<style>
-.story .cols{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,6vw,80px);align-items:center}
-.story p{margin:20px 0 0;max-width:56ch} .years{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(40px,6vw,64px)} .years figure{margin:0} .years figcaption{font:400 12px/1 var(--body);letter-spacing:.24em;text-align:center;margin-top:10px} @media (max-width:700px){.years{grid-template-columns:repeat(3,minmax(0,1fr))}} @media (max-width:760px){.story .cols{grid-template-columns:1fr}}
-</style>
-<section class="story" id="story" style="background:var(--green)"><div class="wrap cols">
-  <img class="ph" src="img/us-hilltop.jpg" style="aspect-ratio:5/4;object-position:50% 45%" alt="Emily resting her head on Jackson's shoulder on a sunny hilltop, with mountains behind them" width="1600" height="1200">
-  <div><span class="label">Our story</span><h2 style="margin-top:14px">A shared "yes" to Jesus.</h2>
-    <p class="serif">Our story began on the World Race Gap Year in 2022, where the Lord threw our hearts wide open for missions and, in that very same season, brought the two of us together. What started as a shared "yes" to Jesus grew into a shared life.</p>
+<section class="story" id="story"><div class="wrap"><h2 class="rise">A shared "yes" to Jesus.</h2>
+  <div class="cols"><div class="pic"><img data-par=".06" src="img/us-hilltop.jpg" alt="Emily resting her head on Jackson's shoulder on a sunny hilltop, with mountains behind them" width="1600" height="1200" loading="lazy"></div>
+  <div class="txt rv"><p class="big">Our story began on the World Race Gap Year in 2022, where the Lord threw our hearts wide open for missions and, in that very same season, brought the two of us together. What started as a shared "yes" to Jesus grew into a shared life.</p>
     <p>In early 2024, we watched God do the miraculous when Emily spent two weeks in the neuro ICU fighting for her life, and He healed her completely. We got engaged that December, married in October 2025, and at every single step He has proven Himself faithful.</p>
     <p>This fall we got to lead Journey School, The World Race's study abroad program, through Japan, South Korea, and Vietnam. Truly one of the most fulfilling seasons of ministry we've ever walked through!</p>
-    <p>Now we're home in Gainesville in the first house we've shared together. We're back to work with Adventures in Missions, Jackson full-time in marketing and Emily part-time right alongside him. Lord knows this has not been the year we expected, even in the slightest, but we're so grateful for what it's been.</p></div>
-</div>
-<div class="wrap"><div class="years" aria-label="The two of us through the years">
-  <figure><img class="ph" src="img/y2022.jpg" style="object-position:42% 50%" alt="A bus full of racers taking a group selfie in 2022" width="480" height="360"><figcaption>2022</figcaption></figure>
-  <figure><img class="ph" src="img/y2023.jpg" style="object-position:50% 75%" alt="Jackson and Emily sitting together outside, her head on his shoulder" width="360" height="540"><figcaption>2023</figcaption></figure>
-  <figure><img class="ph" src="img/y2024.jpg" style="object-position:48% 50%" alt="Jackson on one knee proposing to Emily on a hillside" width="540" height="360"><figcaption>2024</figcaption></figure>
-  <figure><img class="ph" src="img/y2025.jpg" style="object-position:50% 40%" alt="Jackson and Emily on their wedding day, laughing and showing their rings" width="724" height="1086"><figcaption>2025</figcaption></figure>
-  <figure><img class="ph" src="img/y2026.jpg" style="object-position:30% 92%" alt="Jackson and Emily in front of the Eiffel Tower lit up at night" width="724" height="1086"><figcaption>2026</figcaption></figure>
-</div></div></section>
+    <p>Now we're home in Gainesville in the first house we've shared together. We're back to work with Adventures in Missions, Jackson full-time in marketing and Emily part-time right alongside him. Lord knows this has not been the year we expected, even in the slightest, but we're so grateful for what it's been.</p></div></div></div>
+  <div class="years" id="yrs" role="group" aria-label="The two of us through the years">
+    <button aria-pressed="false"><img src="img/y2022.jpg" style="object-position:42% 50%" alt="A bus full of racers taking a group selfie in 2022" loading="lazy"><span>2022</span></button>
+    <button aria-pressed="false"><img src="img/y2023.jpg" style="object-position:50% 75%" alt="Jackson and Emily sitting together outside, her head on his shoulder" loading="lazy"><span>2023</span></button>
+    <button aria-pressed="false"><img src="img/y2024.jpg" style="object-position:48% 50%" alt="Jackson on one knee proposing to Emily on a hillside" loading="lazy"><span>2024</span></button>
+    <button aria-pressed="true"><img src="img/y2025.jpg" style="object-position:50% 40%" alt="Jackson and Emily on their wedding day, laughing and showing their rings" loading="lazy"><span>2025</span></button>
+    <button aria-pressed="false"><img src="img/y2026.jpg" style="object-position:30% 92%" alt="Jackson and Emily in front of the Eiffel Tower lit up at night" loading="lazy"><span>2026</span></button>
+  </div></section>
 
-<style>
-.maggie{background:var(--lav)} .maggie .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
-.maggie p{margin:18px 0 0;max-width:54ch} .maggie .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-@media (max-width:760px){.maggie .cols{grid-template-columns:1fr}}
-</style>
-<section class="maggie" id="maggie"><div class="wrap cols">
-  <div><span class="label">Due February 28, 2027</span><h2 style="margin-top:14px">Meet Maggie!</h2>
-    <p class="serif">Before anything else, we want you to know her name. She's kicking up a storm, and every kick is a reminder that she's here and she's fighting.</p>
+<section class="maggie" id="maggie"><div class="wrap"><h2 class="rise">Meet Maggie!</h2><div class="cols">
+  <div class="txt rv"><p class="due">Due February 28, 2027</p><p class="big">Before anything else, we want you to know her name. She's kicking up a storm, and every kick is a reminder that she's here and she's fighting.</p>
     <p>The doctors are telling us some pretty hard things, and we expect a NICU stay after she's born. There's been real good news too! Her heart is completely healthy, her kidneys look great, and she's growing right on track, with each scan a little stronger than the last.</p>
     <p>We're holding onto the God who knit her together in Emily's womb. He knows her, He sees her, and He loves her even more than we do.</p>
     <div class="row"><button class="btn fill" data-post="2027-01">The latest on Maggie</button><a class="btn" href="https://www.amazon.com/baby-reg/jackson-foster-february-2027-gainesville/3TMQ93DKPDK0Y">Our baby registry</a></div></div>
-  <div style="display:grid;gap:14px">
-    <img class="ph" src="img/maggie-bump.jpg" style="aspect-ratio:4/5" alt="Jackson kissing Emily's cheek as she holds her pregnant belly, in a sunny field with mountains behind them" width="1400" height="1750">
-    <img class="ph" src="img/maggie-ultrasound.jpg" style="aspect-ratio:7/6" alt="An ultrasound image of Maggie" width="805" height="691">
-  </div>
-</div></section>
+  <div class="shots"><img src="img/maggie-bump.jpg" alt="Jackson kissing Emily's cheek as she holds her pregnant belly, in a sunny field with mountains behind them" width="1400" height="1749" loading="lazy"><img class="scan" data-par="-.09" src="img/maggie-ultrasound.jpg" alt="An ultrasound image of Maggie" width="805" height="691" loading="lazy"></div>
+</div></div></section>
 
-<style>
-.what .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;text-align:left}
-.what .three div{padding:28px 26px 32px} .what .three div:nth-child(1){background:var(--lav)}.what .three div:nth-child(2){background:var(--yellow)}.what .three div:nth-child(3){background:var(--orchid)}
-.what h3{font-size:32px;margin:0 0 12px} .what .three p{margin:0 0 12px;font-weight:400;font-size:16px}
-.what .verse{font:300 clamp(28px,3.4vw,42px)/1.25 var(--display);max-width:30ch;margin:clamp(40px,6vw,64px) auto 10px} .what cite{font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);font-style:normal}
-@media (max-width:860px){.what .three{grid-template-columns:1fr}}
-</style>
-<section class="what center" id="work"><div class="wrap">
-  <span class="label">What we do</span><h2 style="margin-top:14px">It's a calling, a ministry, a way to serve the Lord with everything we have.</h2>
-  <div class="three">
+<section class="work" id="work"><div class="wrap"><div class="cols">
+  <div class="l"><div><h2 class="rise">It's a calling, a ministry, a way to serve the Lord with everything we have.</h2><img class="rv" src="img/squad-sunrise.jpg" alt="The squad standing arm in arm on a mountaintop at sunrise" width="724" height="1086" loading="lazy"></div></div>
+  <div class="r">
     <div><h3>Telling the story</h3><p>Jackson leads social media and storytelling for The World Race and Adventures in Missions. We have the privilege of showing the world how the Lord is working both in the United States and all across the globe!</p><p>It feels like a full-circle moment. The World Race is where our own story started, and now we get to share stories and testimonies that can inspire others just as we were inspired.</p></div>
     <div><h3>Sending the next generation</h3><p>Our mission is simple: to GO and make disciples of all nations, to train up the next generation of leaders, and to awaken the Church to radically follow Jesus and advance His Kingdom!</p><p>That's looked like leading squads on the field, serving at training camps, and walking alongside racers as they say yes to Jesus.</p></div>
-    <div><h3>Doing it together</h3><p>Emily works part-time alongside Jackson, and we're learning how to walk in unity as a couple and live a life completely devoted to Him, even in the midst of trial and chaos.</p><p>Right now that means a slower pace in Gainesville, our church, our community, and getting ready for Maggie!</p></div>
-  </div>
-  <p class="verse">"And how can they preach unless they are sent?"</p><cite>Romans 10:15</cite>
+    <div><h3>Doing it together</h3><p>Emily works part-time alongside Jackson, and we're learning how to walk in unity as a couple and live a life completely devoted to Him, even in the midst of trial and chaos.</p><p>Right now that means a slower pace in Gainesville, our church, our community, and getting ready for Maggie!</p></div></div></div>
+  <p class="verse rv">"And how can they preach unless they are sent?"</p><cite>Romans 10:15</cite>
 </div></section>
 
-<style>
-.gospel{} .gospel h2{margin:14px 0 10px}
-.gospel .open{font:400 19px/1.7 var(--body);max-width:52ch;margin:0 auto}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(36px,5vw,60px);text-align:left}
-.four div{padding:26px 24px 30px} .four div:nth-child(1){background:var(--teal)}.four div:nth-child(2){background:var(--coral)}.four div:nth-child(3){background:var(--yellow)}.four div:nth-child(4){background:var(--green)}
-.four b{display:block;font:300 44px/1 var(--display)} .four h3{font-size:32px;margin:8px 0 10px} .four p{margin:0;font-size:16px}
-.verse{font:300 clamp(28px,3.4vw,42px)/1.25 var(--display);max-width:30ch;margin:clamp(44px,6vw,76px) auto 10px} .gospel cite{font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);font-style:normal}
-.invite{max-width:56ch;margin:34px auto 26px}
-@media (max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}} @media (max-width:520px){.four{grid-template-columns:1fr}}
-</style>
-<section class="gospel center" id="gospel"><div class="wrap">
-  <span class="label">The good news</span><h2>Why we care SO much about Jesus.</h2>
-  <p class="open">If you don't fully know who Jesus is, or why we care so much about Him, let us tell you!</p>
-  <div class="four">
-    <div><b>1</b><h3>Creation</h3><p>In the very, very beginning of time, God created the earth! It's true! And along with the earth, He created man, in His own image, to know Him and to walk with Him.</p></div>
-    <div><b>2</b><h3>The fall</h3><p>Adam and Eve were tempted and fell into sin, and sin separates us from God. Every one of us has gone our own way, and none of us can work our way back to Him on our own.</p></div>
-    <div><b>3</b><h3>Redemption</h3><p>But God sent His ONE AND ONLY SON, Jesus. He lived the perfect life none of us could live, died on a cross for our sin, and HE ROSE AGAIN THREE DAYS LATER. The death He died, He died ONCE FOR ALL!</p></div>
-    <div><b>4</b><h3>Restoration</h3><p>Now anyone who trusts in Him is forgiven, made new, and gets to spend eternity with a God who knows them by name. And one day He's coming back to make everything new!</p></div>
+<section class="gospel" id="gospel"><div class="wrap"><h2 class="rise">Why we care SO much about Jesus.</h2>
+  <p class="open big">If you don't fully know who Jesus is, or why we care so much about Him, let us tell you!</p></div>
+  <div class="stack">
+    <div style="--c:var(--teal);--n:0"><h3>Creation</h3><p>In the very, very beginning of time, God created the earth! It's true! And along with the earth, He created man, in His own image, to know Him and to walk with Him.</p></div>
+    <div style="--c:var(--coral);--n:1"><h3>The fall</h3><p>Adam and Eve were tempted and fell into sin, and sin separates us from God. Every one of us has gone our own way, and none of us can work our way back to Him on our own.</p></div>
+    <div style="--c:var(--yellow);--n:2"><h3>Redemption</h3><p>But God sent His ONE AND ONLY SON, Jesus. He lived the perfect life none of us could live, died on a cross for our sin, and HE ROSE AGAIN THREE DAYS LATER. The death He died, He died ONCE FOR ALL!</p></div>
+    <div style="--c:var(--green);--n:3"><h3>Restoration</h3><p>Now anyone who trusts in Him is forgiven, made new, and gets to spend eternity with a God who knows them by name. And one day He's coming back to make everything new!</p></div>
   </div>
-  <p class="verse">"But God proves his own love for us in that while we were still sinners, Christ died for us."</p><cite>Romans 5:8</cite>
-  <p class="invite">If you trust in Him, if you believe this is true, if you confess that He is LORD and give your life to Him, you can be completely free! The invitation is open. He has set a place for you at the table. The only thing left to do is accept that invitation, and we would LOVE to talk with you about it. Text us anytime!</p>
-  <a class="btn fill" href="#contact">Talk with us</a>
+  <div class="wrap end"><div><p class="verse rv">"But God proves his own love for us in that while we were still sinners, Christ died for us."</p><cite>Romans 5:8</cite></div>
+  <div class="inv rv"><p class="big">If you trust in Him, if you believe this is true, if you confess that He is LORD and give your life to Him, you can be completely free! The invitation is open. He has set a place for you at the table. The only thing left to do is accept that invitation, and we would LOVE to talk with you about it. Text us anytime!</p><a class="btn fill" href="#contact">Talk with us</a></div></div>
+</section>
+
+<section class="give" id="give"><div class="wrap"><h2 class="rise">Would you pray about joining our support team?</h2>
+  <p class="goal big">Our goal: <strong>$4,000 a month by February 28</strong> Maggie's due date! <span id="days"></span></p>
+  <div class="meter"><p class="n"><b id="count">$2,800</b> <small>of $4,000 a month</small></p>
+    <div class="track" id="track" role="img" aria-label="70 percent of the monthly goal is committed"><i></i><u></u></div><div class="scale" aria-hidden="true"><span>70%</span><span>$4,000 by Feb 28</span></div></div>
+  <div class="cols"><div>
+      <div class="news"><h3>December update</h3><p>On top of our monthly partners, a few unbelievably generous one-time gifts came in this month. They give our family real breathing room as we get ready for Maggie. Thank you, thank you, THANK YOU!</p><p>Monthly partnership is still what we live on, and it's sitting at $2,800 of $4,000. If you've been praying about joining our team, the invitation is still wide open!</p></div>
+      <div class="whyus"><h3>Why we raise support</h3><p>Our full-time job with Adventures in Missions is support based. The role we're in requires us to raise support, so this is how we work, how we live, and how we provide for a family of three. It's no joke, and it forces us to lay everything down at the feet of Jesus!</p><p>Once we hit 100%, we're able to relax. We're able to breathe.</p>
+      <details><summary>Keep reading</summary><p>Our whole lives, we've both been blessed to be on our parents' insurance. With a baby on the way, it's time for us to get our own for Maggie Moo! So, Lord willing, we're on our way to $4,000 a month. It's daring, it's scary, but we know the Lord will provide!</p><p>Whether that looks like $10 a month, $50 a month, or more, every bit gets us closer. Sit with the Lord. ASK HIM! How is He leading you?</p></details></div></div>
+    <div class="ways"><h3>27 monthly partners and counting!</h3>
+      <div class="amts" role="group" aria-label="Monthly amount"><button data-a="10" aria-pressed="false" style="--c:var(--teal)">$10</button><button data-a="25" aria-pressed="false" style="--c:var(--green)">$25</button><button data-a="50" aria-pressed="false" style="--c:var(--orchid)">$50</button><button data-a="100" aria-pressed="false" style="--c:var(--coral)">$100</button></div>
+      <p class="does big" id="does" aria-live="polite">Right now we're at $2,800 a month, which leaves $1,200 to go!</p>
+      <a class="btn fill" id="givebtn" href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster">Give monthly</a>
+      <div class="other"><a class="btn" href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster">Give one time</a><a class="btn" href="https://venmo.com/u/jacksonnfosterr">Venmo us</a></div>
+      <p class="fine">Monthly support is given through our support raising page and is tax-deductible. Pick "Monthly" there and enter your amount. One-time gifts there are tax-deductible too, through Adventures in Missions. If committing monthly feels like a lot, no worries at all! You can Venmo us (@jacksonnfosterr), and we'll take care of getting it added to our support.</p></div></div>
+  <div class="goes"><h3>Where your support goes, and why.</h3>
+    <div class="g3"><div style="--c:var(--teal)"><h3>Everyday life</h3><p>We're full-time missionaries, and we live largely off of support raised income. Through financial partnership, we're able to afford the basic necessities of life: rent, utilities, groceries, and more.</p></div>
+      <div style="--c:var(--lav)"><h3>Insurance for Maggie</h3><p>Adventures in Missions has great insurance, especially for the season we're walking into. The catch is that it costs about $1,000 a month, which is why our goal went from $3,500 to $4,000.</p></div>
+      <div style="--c:var(--coral)"><h3>Staying on mission</h3><p>Monthly support is our primary way of raising support. It's what lets us keep saying yes to full-time ministry, and it's tax-deductible!</p></div></div>
+    <p class="why big">"We ought therefore to show hospitality to such people so that we may work together for the truth." (3 John 8) WORK TOGETHER! Guys, that's YOU! If you've ever prayed for us, given, or sent an encouraging text, you're right here in it WITH us!</p></div>
 </div></section>
 
-<style>
-.give{background:var(--yellow)}
-.give .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start;margin-top:36px}
-.meter b{font:400 clamp(60px,9vw,110px)/1 var(--display)} .meter small{font:400 clamp(26px,3.4vw,40px)/1 var(--display);color:var(--ink);white-space:nowrap}
-.track{height:34px;border-radius:99px;overflow:hidden;background:#fff;margin:22px 0 8px;border:2px solid var(--ink)} .scale{display:flex;justify-content:space-between;font:400 11.5px var(--body);letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px} .track i{display:flex;align-items:center;justify-content:flex-end;height:100%;width:70%;background:var(--coral);border-right:2px solid var(--ink);padding-right:12px;font:500 14px var(--body);font-style:normal;letter-spacing:.08em}
-.meter p{margin:16px 0 0;max-width:48ch} .count{font:400 12px var(--body);letter-spacing:.18em;text-transform:uppercase;margin:18px 0 0}
-.amts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px} .amts a{background:#fff;border:1px solid var(--line);padding:20px 6px;text-align:center;text-decoration:none;transition:background .2s,color .2s}
-.amts a:nth-child(1){background:var(--teal)}.amts a:nth-child(2){background:var(--green)}.amts a:nth-child(3){background:var(--orchid)}.amts a:nth-child(4){background:var(--coral)} .amts a{border-color:transparent} .amts a:hover{background:var(--ink);color:#fff} .amts b{display:block;font:300 38px/1 var(--display)} .amts span{font:400 11px var(--body);letter-spacing:.18em;text-transform:uppercase}
-.other{display:grid;gap:10px;margin-top:10px} .other a{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--ink);padding:16px 20px;text-decoration:none;font:400 12.5px var(--body);letter-spacing:.18em;text-transform:uppercase} .other a:hover{background:var(--ink);color:#fff} .other span{font:300 14px var(--body);letter-spacing:0;text-transform:none;opacity:.75}
-.fine{font-size:14px;color:var(--soft);margin:14px 0 0} .goal{font:400 19px/1.7 var(--body);margin:16px 0 0} .goal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px} .goal strong{font-weight:500;background:var(--coral);padding:7px 18px;border-radius:99px;white-space:nowrap} .goal span{display:inline-block;font:400 12px var(--body);letter-spacing:.18em;text-transform:uppercase;background:var(--ink);color:#fff;padding:6px 10px;vertical-align:middle} .meter .label{display:block;margin-top:26px;color:var(--ink)}
-@media (max-width:760px){.give .cols{grid-template-columns:1fr}.amts{grid-template-columns:repeat(2,1fr)}}
-</style>
-<section class="give" id="give"><div class="wrap">
-  <span class="label">Support update</span><h2 style="margin-top:14px">Would you pray about joining our support team?</h2>
-  <p class="goal">Our goal: <strong>$4,000 a month by February 28</strong> Maggie's due date!<span id="days"></span></p>
-  <div class="cols">
-    <div class="meter"><b>$2,800</b> <small>of $4,000 a month</small><div class="track" role="img" aria-label="70 percent of the monthly goal is committed"><i>70%</i></div><div class="scale" aria-hidden="true"><span>$0</span><span>$4,000 by Feb 28</span></div>
-      <p class="serif">Right now we're at $2,800 a month, which leaves $1,200 to go!</p>
-      <div class="news" style="background:#fff;border:2px solid var(--ink);padding:18px 20px;margin:20px 0 28px"><span class="label">December update</span>
-        <p style="margin:10px 0 0">On top of our monthly partners, a few unbelievably generous one-time gifts came in this month. They give our family real breathing room as we get ready for Maggie. Thank you, thank you, THANK YOU!</p>
-        <p style="margin:10px 0 0">Monthly partnership is still what we live on, and it's sitting at $2,800 of $4,000. If you've been praying about joining our team, the invitation is still wide open!</p></div>
-      <span class="label">Why we raise support</span>
-      <p>Our full-time job with Adventures in Missions is support based. The role we're in requires us to raise support, so this is how we work, how we live, and how we provide for a family of three. It's no joke, and it forces us to lay everything down at the feet of Jesus!</p>
-      <p>Once we hit 100%, we're able to relax. We're able to breathe.</p>
-      <p>Our whole lives, we've both been blessed to be on our parents' insurance. With a baby on the way, it's time for us to get our own for Maggie Moo! So, Lord willing, we're on our way to $4,000 a month. It's daring, it's scary, but we know the Lord will provide!</p>
-      <p>Whether that looks like $10 a month, $50 a month, or more, every bit gets us closer. Sit with the Lord. ASK HIM! How is He leading you?</p></div>
-    <div><div class="amts">
-        <a href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster"><b>$10</b><span>a month</span></a>
-        <a href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster"><b>$25</b><span>a month</span></a>
-        <a href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster"><b>$50</b><span>a month</span></a>
-        <a href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster"><b>$100</b><span>a month</span></a></div>
-      <div class="other">
-        <a href="https://adventuresinmissions.servicereef.com/events/adventures-in-missions-3/staff-admin-2027/participants/jackson-foster">Give one time <span>Tax-deductible, through Adventures in Missions</span></a>
-        <a href="https://venmo.com/u/jacksonnfosterr">Venmo us <span>@jacksonnfosterr</span></a></div>
-      <p class="fine">Monthly support is given through our support raising page and is tax-deductible. Pick "Monthly" there and enter your amount. If committing monthly feels like a lot, no worries at all! You can Venmo us, and we'll take care of getting it added to our support.</p>
-      <p class="count">27 monthly partners and counting!</p></div>
-  </div>
-<style>
-.goes{margin-top:clamp(40px,6vw,70px);border-top:1px solid var(--ink);padding-top:clamp(28px,4vw,44px)}
-.goes .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px} .goes .g3 div{padding:28px 26px 32px;background:var(--teal)} .goes .g3 div:nth-child(2){background:var(--lav)} .goes .g3 div:nth-child(3){background:var(--coral)} .goes h3{font-size:34px;margin:0 0 10px} .goes p{margin:0;font-weight:400} .goes .big{font:400 clamp(34px,4.6vw,52px)/1.1 var(--display);margin:0}
-.goes .why{font:400 19px/1.7 var(--body);max-width:62ch;margin:34px 0 0}
-@media (max-width:760px){.goes .g3{grid-template-columns:1fr}}
-</style>
-  <div class="goes"><h3 class="big">Where your support goes, and why.</h3>
-    <div class="g3">
-      <div><h3>Everyday life</h3><p>We're full-time missionaries, and we live largely off of support raised income. Through financial partnership, we're able to afford the basic necessities of life: rent, utilities, groceries, and more.</p></div>
-      <div><h3>Insurance for Maggie</h3><p>Adventures in Missions has great insurance, especially for the season we're walking into. The catch is that it costs about $1,000 a month, which is why our goal went from $3,500 to $4,000.</p></div>
-      <div><h3>Staying on mission</h3><p>Monthly support is our primary way of raising support. It's what lets us keep saying yes to full-time ministry, and it's tax-deductible!</p></div>
-    </div>
-    <p class="why">"We ought therefore to show hospitality to such people so that we may work together for the truth." (3 John 8) WORK TOGETHER! Guys, that's YOU! If you've ever prayed for us, given, or sent an encouraging text, you're right here in it WITH us!</p>
-  </div>
-</div></section>
-
-<style>
-.thanks{background:var(--coral)} .thanks h2{margin:14px 0 0} .thanks p{max-width:60ch;margin:22px auto 0} 
-</style>
-<section class="thanks center" id="thanks"><div class="wrap">
-  <span class="label" style="color:var(--ink)">To our support team</span><h2>THANK YOU!</h2>
-  <p class="serif">"Thank you" would never do justice to the way we are blessed, the way we are honored, the way we feel covered.</p>
+<section class="thanks" id="thanks"><div class="wrap"><h2 class="rise">THANK YOU!</h2><div class="t">
+  <p class="rv">"Thank you" would never do justice to the way we are blessed, the way we are honored, the way we feel covered.</p>
   <p>To everybody who has prayed, given, called, texted, emailed, DMed, or reached out in any way to support us: we're overwhelmed with gratitude for the people who have said yes to us time and time again. We've been blown away by the covering of prayer and the true, abundant peace of the Holy Spirit that has flowed out of it.</p>
-  <p>And if you're praying about joining our team, thank you for even being here. We don't expect anything at all. However you're a part of our lives, whether through prayer, support, a text, or just cheering us on from afar, we mean it. We are so deeply grateful!</p>
-</div></section>
+  <p>And if you're praying about joining our team, thank you for even being here. We don't expect anything at all. However you're a part of our lives, whether through prayer, support, a text, or just cheering us on from afar, we mean it. We are so deeply grateful!</p></div></div></section>
 
-<style>
-.uphead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:34px} .uphead p{margin:10px 0 0;color:var(--soft)}
-.chips{display:flex;gap:8px} .chip{border:1px solid var(--line);background:transparent;padding:8px 16px;font:400 12px var(--body);letter-spacing:.16em;color:var(--ink);cursor:pointer} .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--line)}
-.cardp{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:12px;padding:28px 26px;min-height:250px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}
-.cardp:hover{background:var(--sand)} .cardp:nth-child(6n+2):hover{background:var(--teal)}.cardp:nth-child(6n+3):hover{background:var(--green)}.cardp:nth-child(6n+4):hover{background:var(--yellow)}.cardp:nth-child(6n+5):hover{background:var(--orchid)}.cardp:nth-child(6n):hover{background:var(--lav)}.cardp:nth-child(6n+1):hover{background:var(--coral)}
-.cardp .when::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:var(--teal)} .cardp:nth-child(6n+2) .when::before{background:var(--coral)}.cardp:nth-child(6n+3) .when::before{background:var(--green)}.cardp:nth-child(6n+4) .when::before{background:var(--orchid)}.cardp:nth-child(6n+5) .when::before{background:var(--yellow)}.cardp:nth-child(6n) .when::before{background:var(--lav)} .cardp:focus-visible{outline:2px solid var(--pine);outline-offset:-2px}
-.cardp .when{font:400 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)} .cardp h3{font-size:30px;line-height:1.1} .cardp p{margin:0;font-size:15px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden} .cardp .more{margin-top:auto;font:400 11.5px var(--body);letter-spacing:.2em;text-transform:uppercase}
-.cardp.lead{grid-column:span 2;background:var(--lav)} .cardp.lead:hover{background:var(--lav)} .cardp.lead h3{font-size:clamp(40px,5vw,60px)} .cardp.lead p{font-size:17px;color:var(--ink)}
-.allbtn{grid-column:1/-1;justify-self:center;margin:28px 0 0}
-@media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}} @media (max-width:600px){.cards{grid-template-columns:1fr}.cardp.lead{grid-column:auto}}
-</style>
-<section class="updates" id="updates"><div class="wrap">
-  <div class="uphead"><div><span class="label">Updates</span><h2 style="margin-top:14px">Every newsletter we've ever sent.</h2><p>Newest first, all the way back to 2024. <a href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Get them by email</a>.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="btn fill" id="story-btn">Tell me a story</button><div class="chips" id="years"></div></div></div>
-  <div class="cards" id="cards"><p style="color:var(--soft);padding:24px">Loading our updates…</p></div>
-</div></section>
+<section class="updates" id="updates"><div class="wrap"><h2 class="rise">Every newsletter we've ever sent.</h2><p class="intro big">Newest first, all the way back to 2024. <a href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Get them by email</a>.</p>
+  <div class="tools"><button class="btn fill" id="story-btn">Tell me a story</button><div class="chips" id="years"></div><input type="search" id="find" placeholder="Search our letters" aria-label="Search our letters"></div>
+  <div id="cards"><p>Loading our updates…</p></div></div></section>
 
-<style>
-.squad .big{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 62%;height:auto;margin-top:36px}
-.route{list-style:none;margin:44px 0 0;padding:26px 0 0;display:grid;grid-template-columns:repeat(7,minmax(84px,1fr));position:relative;overflow-x:auto}
-.route::before{content:"";position:absolute;left:7%;right:7%;top:71px;height:3px;background:var(--line)}
-.route li{text-align:center;position:relative;padding:0 4px 4px} .route .flag{font-size:30px;line-height:1;display:block}
-.route .dot{display:block;width:17px;height:17px;border-radius:50%;margin:10px auto 10px;background:#fff;border:3px solid var(--line);position:relative}
-.route li.done .dot{background:var(--teal);border-color:var(--teal)} .route li.now .dot{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 6px rgba(255,147,132,.3)}
-.route .name{font:400 12px/1.3 var(--body);letter-spacing:.18em;text-transform:uppercase} .route li.now .name{font-weight:500}
-.route .tag{position:absolute;top:-26px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;font:400 10.5px var(--body);letter-spacing:.16em;text-transform:uppercase;padding:5px 9px;display:none} .route li.now .tag{display:block}
-.squad .next{margin:44px auto 0;max-width:60ch;text-align:center;font-size:19px} .next b{display:block;font:400 12px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
-.squad .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);margin-top:36px;align-items:start} .squad p{margin:0 0 16px} .squad .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
-@media (max-width:760px){.squad .cols{grid-template-columns:1fr}}
-</style>
-<section class="squad" id="squad"><div class="wrap">
-  <div class="center"><span class="label">From the field</span><h2 style="margin-top:14px">Journey School, A Squad.</h2></div>
-  <img class="big" src="img/squad-all.jpg" alt="The whole squad piled together and laughing in a living room on the field" width="1086" height="724">
-  <ol class="route" id="route" aria-label="The squad's route">
+<section class="squad" id="squad"><div class="wrap"><h2 class="rise">Journey School, A Squad.</h2></div><div class="band"><img data-par="-.07" src="img/squad-all.jpg" alt="The whole squad piled together and laughing in a living room on the field" width="1086" height="724" loading="lazy"></div>
+  <div class="wrap"><ol class="route" id="route" aria-label="The squad's route">
     <li data-from="2026-08-31"><span class="tag">They're here now</span><span class="flag" aria-hidden="true">🇯🇵</span><span class="dot"></span><span class="name">Japan</span></li>
     <li data-from="2026-10-12"><span class="tag">They're here now</span><span class="flag" aria-hidden="true">🇰🇷</span><span class="dot"></span><span class="name">South Korea</span></li>
     <li data-from="2026-10-23"><span class="tag">They're here now</span><span class="flag" aria-hidden="true">🇻🇳</span><span class="dot"></span><span class="name">Vietnam</span></li>
@@ -260,67 +255,42 @@ section{padding:clamp(64px,9vw,120px) 0} .center{text-align:center}
     <li data-from="2027-02-22"><span class="tag">They're here now</span><span class="flag" aria-hidden="true">🇮🇩</span><span class="dot"></span><span class="name">Indonesia</span></li>
     <li data-from="2027-03-01" data-to="2027-04-14"><span class="tag">They're here now</span><span class="flag" aria-hidden="true">🇦🇺</span><span class="dot"></span><span class="name">Australia</span></li>
   </ol>
-  <p class="serif center" style="max-width:56ch;margin:40px auto 0">We truly love every single person on that squad, and they've been in it to win it since day one!</p>
-  <div class="row" style="justify-content:center;margin-top:24px"><a class="btn fill" href="https://squad.theworldrace.org/26JSFall">Follow along with squad blogs</a><a class="btn" href="https://www.instagram.com/wrjourneyschool/">@wrjourneyschool</a></div>
-  <p class="next"><b>What's next for us</b>A slower season at home, where we're preparing to welcome home a beautiful baby girl!</p>
-</div></section>
+  <div class="b"><div><p class="big">We truly love every single person on that squad, and they've been in it to win it since day one!</p><div class="row"><a class="btn fill" href="https://squad.theworldrace.org/26JSFall">Follow along with squad blogs</a><a class="btn" href="https://www.instagram.com/wrjourneyschool/">@wrjourneyschool</a></div></div>
+  <p class="next"><span>What's next for us</span>A slower season at home, where we're preparing to welcome home a beautiful baby girl!</p></div></div></section>
 
-<style>.grid-ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px} @media (max-width:600px){.grid-ph{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-ph img:last-child{display:none}}</style>
-<section id="photos" style="padding-top:0"><div class="wrap"><div class="center"><span class="label">Photos</span><h2 style="margin-top:14px">Lately.</h2></div>
-  <div class="grid-ph">
-    <img class="ph" src="img/lately-street.jpg" style="grid-column:1/-1;aspect-ratio:3/2;object-position:50% 60%" alt="Jackson and four friends taking a selfie on a rainy city street at night" width="1024" height="768">
-    <img class="ph" src="img/home.jpg" alt="Jackson and Emily taking a selfie in the driveway of their new townhome" width="360" height="480">
-    <img class="ph" src="img/emily-ultrasound.jpg" alt="Emily holding up a strip of ultrasound photos in a waiting room" width="360" height="480">
-    <img class="ph" src="img/lately-elevator.jpg" alt="Jackson and friends photographed in the mirrored ceiling of an elevator" width="768" height="1024">
-    <img class="ph" src="img/tokyo-mirror.jpg" style="object-position:50% 80%" alt="Jackson and four squad members taking a photo in a round street mirror in Tokyo" width="768" height="1024">
-    <img class="ph" src="img/us-tokyo.jpg" style="object-position:50% 100%" alt="Jackson and Emily under a tall wooden torii gate in Tokyo" width="724" height="1086">
-    <img class="ph" src="img/squad-sunrise.jpg" style="object-position:50% 62%" alt="The squad standing arm in arm on a mountaintop at sunrise" width="724" height="1086">
-  </div></div></section>
+<section class="photos" id="photos"><div class="wrap head"><h2 class="rise">Lately.</h2><div class="arrows"><button id="pl" aria-label="Earlier photos">←</button><button id="pr" aria-label="More photos">→</button></div></div>
+  <div class="reel" id="reel">
+    <button class="wide"><img src="img/lately-street.jpg" alt="Jackson and four friends taking a selfie on a rainy city street at night" loading="lazy"></button>
+    <button><img src="img/home.jpg" alt="Jackson and Emily taking a selfie in the driveway of their new townhome" loading="lazy"></button>
+    <button><img src="img/emily-ultrasound.jpg" alt="Emily holding up a strip of ultrasound photos in a waiting room" loading="lazy"></button>
+    <button><img src="img/us-dover.jpg" style="object-position:50% 78%" alt="Jackson and Emily hugging on a clifftop path above the sea" loading="lazy"></button>
+    <button><img src="img/lately-elevator.jpg" alt="Jackson and friends photographed in the mirrored ceiling of an elevator" loading="lazy"></button>
+    <button><img src="img/tokyo-mirror.jpg" style="object-position:50% 80%" alt="Jackson and four squad members taking a photo in a round street mirror in Tokyo" loading="lazy"></button>
+    <button><img src="img/us-tokyo.jpg" style="object-position:50% 100%" alt="Jackson and Emily under a tall wooden torii gate in Tokyo" loading="lazy"></button>
+    <button><img src="img/us-tetons.jpg" style="object-position:50% 45%" alt="Jackson and Emily smiling together in front of the Teton mountains at sunrise" loading="lazy"></button>
+  </div></section>
+<dialog id="look" aria-label="Photo"><img alt=""><div><button class="btn" data-d="-1">Back</button><button class="btn" data-d="1">Next</button><button class="btn" data-d="0">Close</button></div></dialog>
 
-<style>
-.pray{background:var(--teal)} .pray ul{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 60px}
-.pray li{border-top:1px solid var(--ink);padding-top:14px} .pray li b{display:block;font:500 11.5px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px} .pray li span{font:400 17px/1.6 var(--body)}
-.pray .row{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;align-items:center} @media (max-width:700px){.pray ul{grid-template-columns:1fr}}
-</style>
-<section class="pray" id="pray"><div class="wrap"><span class="label">Pray for us</span><h2 style="margin-top:14px">Please stand in the gap for us.</h2>
-  <ul>
-    <li><b>Pray for Maggie</b><span>For healing over her brain, her belly, and her lungs, and for her to keep growing stronger with every scan.</span></li>
-    <li><b>Pray for wisdom</b><span>For her doctors as they build her care plan and decide where she'll be delivered.</span></li>
-    <li><b>Pray for Emily</b><span>For rest, strength, and a healthy body as she carries Maggie.</span></li>
-    <li><b>Pray for our hearts</b><span>For the peace that passes all understanding as we prepare for February and a NICU stay.</span></li>
-    <li><b>Pray for financial peace</b><span>As we walk through unexpected bills and unexpected things to come. He is our provider!</span></li>
-    <li><b>Pray for A Squad</b><span>For health, unity, and open doors to share Jesus in Thailand!</span></li>
-  </ul>
-  <div class="row"><span class="serif">AND WE WANT TO PRAY FOR YOU!</span><a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSdQLkeJeewPIgKukVVZiQglPt4fpgoBBI1v8OGh2YiaiV5YvQ/viewform">Send us your prayer requests</a></div>
-</div></section>
+<section class="pray" id="pray"><div class="wrap"><h2 class="rise">Please stand in the gap for us.</h2>
+  <ul><li><b>Pray for Maggie</b><span class="big">For healing over her brain, her belly, and her lungs, and for her to keep growing stronger with every scan.</span></li>
+    <li><b>Pray for wisdom</b><span class="big">For her doctors as they build her care plan and decide where she'll be delivered.</span></li>
+    <li><b>Pray for Emily</b><span class="big">For rest, strength, and a healthy body as she carries Maggie.</span></li>
+    <li><b>Pray for our hearts</b><span class="big">For the peace that passes all understanding as we prepare for February and a NICU stay.</span></li>
+    <li><b>Pray for financial peace</b><span class="big">As we walk through unexpected bills and unexpected things to come. He is our provider!</span></li>
+    <li><b>Pray for A Squad</b><span class="big">For health, unity, and open doors to share Jesus in Thailand!</span></li></ul>
+  <div class="you"><span>AND WE WANT TO PRAY FOR YOU!</span><a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSdQLkeJeewPIgKukVVZiQglPt4fpgoBBI1v8OGh2YiaiV5YvQ/viewform">Send us your prayer requests</a></div></div></section>
 
-<style>
-.contact .cols{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,80px);align-items:center}
-.contact .lede{margin:18px 0 0;max-width:50ch}
-.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px} .people div{padding-top:0} .people h3{font-size:32px;margin-bottom:8px} .people img{width:128px;height:128px;border-radius:50%;object-fit:cover;margin:0 0 14px;border:6px solid var(--coral);background:#fff} .people div:nth-child(2) img{border-color:var(--teal)} .people a{display:block;text-decoration:none;overflow-wrap:anywhere} .people a:hover{color:var(--soft)}
-.contact .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-@media (max-width:760px){.contact .cols{grid-template-columns:1fr}} @media (max-width:520px){.people{grid-template-columns:1fr;gap:40px}}
-</style>
-<section class="contact" id="contact"><div class="wrap cols">
-  <img class="ph" src="img/us-bench.jpg" style="object-position:50% 72%" alt="Jackson and Emily sitting close on a bench, looking out over the sea at sunset" width="724" height="1086">
-  <div><span class="label">Get in touch</span><h2 style="margin-top:14px">We would LOVE for you to reach out!</h2>
-    <p class="lede serif">If you need prayer, if you need healing, if you're struggling, if you want to hear more about Jesus or about partnering with us, TEXT US! EMAIL US!</p>
-    <div class="people">
-      <div><img src="img/jackson.jpg" alt="Jackson smiling with Half Dome behind him" width="480" height="480"><h3>Jackson Foster</h3><a href="tel:+15034309267">503-430-9267</a><a href="mailto:jacksonfoster@adventures.org">jacksonfoster@adventures.org</a></div>
-      <div><img src="img/emily.jpg" alt="Emily smiling with Half Dome behind her" width="480" height="480"><h3>Emily Foster</h3><a href="tel:+18643992481">864-399-2481</a><a href="mailto:emily.foster@adventures.org">emily.foster@adventures.org</a></div>
-    </div>
-    <div class="row"><a class="btn fill" href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Get our updates by email</a></div></div>
-</div></section>
+<section class="contact" id="contact"><div class="cols"><div class="side"><img src="img/us-bench.jpg" alt="Jackson and Emily sitting close on a bench, looking out over the sea at sunset" width="724" height="1086" loading="lazy"></div>
+  <div class="say"><h2 class="rise">We would LOVE for you to reach out!</h2><p class="lede big">If you need prayer, if you need healing, if you're struggling, if you want to hear more about Jesus or about partnering with us, TEXT US! EMAIL US!</p>
+    <div class="people"><div><img src="img/jackson.jpg" alt="Jackson smiling with Half Dome behind him" width="480" height="480" loading="lazy"><h3>Jackson Foster</h3><a href="tel:+15034309267">503-430-9267</a><a href="mailto:jacksonfoster@adventures.org">jacksonfoster@adventures.org</a></div>
+      <div><img src="img/emily.jpg" alt="Emily smiling with Half Dome behind her" width="480" height="480" loading="lazy"><h3>Emily Foster</h3><a href="tel:+18643992481">864-399-2481</a><a href="mailto:emily.foster@adventures.org">emily.foster@adventures.org</a></div></div>
+    <a class="btn fill" href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Get our updates by email</a></div></div></section>
 
-<style>
-footer{padding:46px 0;font-size:14px;color:var(--soft)} footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center} footer b{font:300 34px var(--display);color:var(--ink)} footer nav{font:400 12px var(--body);letter-spacing:.18em;text-transform:uppercase;display:flex;gap:20px;flex-wrap:wrap} footer a{text-decoration:none;color:var(--ink)}
-</style>
-<div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<footer><div class="wrap"><div><b>The Fosters</b><br>With so much love, Jackson, Emily &amp; Maggie</div><nav aria-label="Footer"><a href="#give">Give</a><a href="#updates">Updates</a><a href="#contact">Contact</a><a href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Email signup</a></nav></div></footer>
+<footer><div class="wrap"><p>With so much love,<br>Jackson, Emily &amp; Maggie</p><img src="img/wordmark.webp" alt="On Mission with the Fosters" width="2714" height="181" loading="lazy"><nav aria-label="Footer"><a href="#give">Give</a><a href="#updates">Updates</a><a href="#pray">Pray</a><a href="#contact">Contact</a><a href="https://icloud.us21.list-manage.com/subscribe?u=31c8ab8d289f58b80c0dd9899&amp;id=26fab1258e">Email signup</a></nav></div></footer>
 </main>
 
 <style>
-#reader{display:none;min-height:100vh} #reader .wrap{max-width:760px;padding-top:40px;padding-bottom:100px}
+#reader{display:none;min-height:100vh} #reader .wrap{max-width:760px;padding-top:120px;padding-bottom:100px}
 #reader .back{background:none;border:0;font:400 12px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--ink);cursor:pointer;padding:0;border-bottom:1px solid var(--ink)}
 #reader h1{font-size:clamp(44px,7vw,80px);margin:26px 0 12px} #reader .when{color:var(--soft)}
 #reader .body{font:400 18px/1.75 var(--body);margin-top:36px} #reader .body p{margin:0 0 1.05em;overflow-wrap:anywhere} #reader .body p.h{font:400 12.5px/1.4 var(--body);letter-spacing:.22em;color:var(--soft);margin:2.4em 0 .8em}
@@ -348,14 +318,19 @@ const $=s=>document.querySelector(s);
 const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==='text')e.textContent=v;else if(x==='cls')e.className=v;else e.setAttribute(x,v)}e.append(...k);return e};
 const day=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 let POSTS=[],year='All',lastY=0,all=false;
-function draw(){const C=$('#cards');C.replaceChildren();
-  const L=POSTS.filter(p=>year==='All'||p.date.startsWith(year)),cut=year==='All'&&!all?8:L.length;
-  L.slice(0,cut).forEach((p,i)=>{
-    const b=el('button',{cls:'cardp'+(i===0&&year==='All'?' lead':''),'aria-label':'Read '+p.title},el('span',{cls:'when',text:p.label}),el('h3',{text:p.title}),el('p',{text:p.excerpt}),el('span',{cls:'more',text:'Read the letter'}));
+let query='';const TINT=['--green','--yellow','--orchid','--lav','--coral','--teal'];
+const flat=p=>p._t||(p._t=(p.title+' '+p.label+' '+p.excerpt+' '+p.paras.map(([t,x])=>typeof x==='string'?x:Array.isArray(x)?x.map(s=>s.t||s).join(''):'').join(' ')).toLowerCase().replace(/’/g,"'"));
+function draw(){const C=$('#cards');C.replaceChildren();const q=query.trim().toLowerCase().replace(/’/g,"'"),home=year==='All'&&!q;
+  const L=POSTS.filter(p=>(year==='All'||p.date.startsWith(year))&&(!q||flat(p).includes(q))),cut=home&&!all?8:L.length;
+  if(!L.length)C.append(el('p',{cls:'big',text:'No letters with that one. Try another word!'}));
+  L.slice(0,cut).forEach((p,i)=>{let b;
+    if(i===0&&home){const im=p.paras.find(x=>x[0]==='img');b=el('button',{cls:'lead'+(im?'':' solo'),'aria-label':'Read '+p.title});if(im)b.append(el('span',{cls:'im'},el('img',{src:im[1].src,alt:''})));b.append(el('span',{cls:'c'},el('span',{cls:'when',text:p.label}),el('h3',{text:p.title}),el('p',{text:p.excerpt}),el('span',{cls:'more',text:'Read the letter'})))}
+    else b=el('button',{cls:'item',style:'--c:var('+TINT[i%6]+')','aria-label':'Read '+p.title+', '+p.label},el('span',{cls:'when',text:p.label}),el('h3',{text:p.title}),el('span',{cls:'go',text:'→','aria-hidden':'true'}));
     b.onclick=()=>{location.hash='post-'+p.id};C.append(b)});
   if(cut<L.length){const m=el('button',{cls:'btn allbtn',text:'Show all '+L.length+' updates'});m.onclick=()=>{all=true;draw()};C.append(m)}}
+$('#find').oninput=e=>{query=e.target.value;if(POSTS.length)draw()};
 function show(){const h=location.hash.slice(1),m=h.startsWith('post-')&&POSTS.find(p=>'post-'+p.id===h);
-  if(!m){if(document.body.classList.contains('reading')){document.body.classList.remove('reading');scrollTo(0,lastY)}return}
+  if(!m){if(document.body.classList.contains('reading')){document.body.classList.remove('reading');const t=h&&h!=='updates'&&document.getElementById(h);if(t)t.scrollIntoView({behavior:'instant'});else scrollTo({top:lastY,behavior:'instant'})}return}
   if(!document.body.classList.contains('reading'))lastY=scrollY;
   $('#rLabel').textContent=m.label;$('#rTitle').textContent=m.title;$('#rWhen').textContent=day(m.date)+' · about '+Math.max(1,Math.round(m.words/230))+' minute read';
   const o=$('#rOrig');if(m.archive){o.href=m.archive;o.hidden=false}else o.hidden=true;
@@ -369,13 +344,51 @@ function show(){const h=location.hash.slice(1),m=h.startsWith('post-')&&POSTS.fi
     if(t==='img'){B.append(el('img',{cls:'pic'+(x.h>x.w?' tall':''),src:x.src,alt:x.alt,width:x.w,height:x.h,loading:'lazy'}));return}
     if(t==='q'){B.append(el('blockquote',{text:x}));return}
     if(t==='h')B.append(el('h2',{cls:'c'+(hc++%6),text:x}));else B.append(para(t==='sh'?'sh':'',x))});
-  document.body.classList.add('reading');scrollTo(0,0)}
+  document.body.classList.add('reading');scrollTo({top:0,behavior:'instant'})}
 addEventListener('hashchange',show);
 {const L=[...document.querySelectorAll('#route li')],t=new Date();L.forEach((li,i)=>{const f=new Date(li.dataset.from+'T00:00:00'),e=L[i+1]?new Date(L[i+1].dataset.from+'T00:00:00'):new Date(li.dataset.to+'T23:59:59');if(t>=e)li.classList.add('done');else if(t>=f)li.classList.add('now')})}
 {const n=Math.ceil((new Date('2027-02-28T23:59:59-05:00')-new Date())/864e5);if(n>0)$('#days').textContent=n+(n===1?' day':' days')+' to go'}
 $('#story-btn').onclick=()=>{if(!POSTS.length)return;const cur=location.hash.slice(6);let p;do{p=POSTS[Math.floor(Math.random()*POSTS.length)]}while(POSTS.length>1&&p.id===cur);location.hash='post-'+p.id};
 const goBack=()=>{location.hash='updates'};$('#another').onclick=()=>$('#story-btn').onclick();$('#back').onclick=goBack;$('#back2').onclick=goBack;
 document.querySelectorAll('[data-post]').forEach(b=>b.onclick=()=>{location.hash='post-'+b.dataset.post});
+/* ---- movement and little interactions ---- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,$$=s=>[...document.querySelectorAll(s)];
+{const L=$('#lit'),w=L.textContent.split(' ');L.replaceChildren(...w.flatMap(x=>[el('span',{text:x}),' ']))}
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target);if(e.target.id==='track')countUp()}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv,.rise,#track').forEach(e=>seen.observe(e));
+let picked=false;function countUp(){if(calm||picked)return;const o=$('#count'),t0=performance.now();(function f(t){if(picked)return;const k=Math.min(1,Math.max(0,(t-t0)/1500)),v=Math.round(2800*(1-(1-k)**3)/10)*10;o.textContent='$'+v.toLocaleString('en-US');if(k<1)requestAnimationFrame(f)})(t0)}
+const pars=$$('[data-par]'),words=$$('#lit span');let tick=false;
+function frame(){tick=false;const y=scrollY,vh=innerHeight,d=document.documentElement;
+  document.body.classList.toggle('scrolled',y>vh*.27);
+  $('#progress').style.setProperty('--p',100*y/Math.max(1,d.scrollHeight-vh)+'%');
+  if(document.body.classList.contains('reading'))return;
+  const r=$('#lit').getBoundingClientRect(),k=(vh*.86-r.top)/(r.height+vh*.28);words.forEach((w,i)=>w.classList.toggle('on',calm||i/words.length<k));
+  if(calm)return;
+  if(y<vh*1.2)$('#mark').style.transform='translate('+mx+'px,'+(y*.62+my)+'px)';
+  pars.forEach(p=>{const b=p.parentElement.getBoundingClientRect();if(b.bottom>-200&&b.top<vh+200){const c=(b.top+b.height/2-vh/2),s=+p.dataset.par;p.style.transform=p.classList.contains('scan')?'translateY('+c*s+'px)':s>0?'scale(1.12) translateY('+Math.max(-5,Math.min(5,c*.012))+'%)':'translateY('+Math.max(-13,Math.min(0,-6.5+c*.012))+'%)'}})}
+let mx=0,my=0;const ask=()=>{if(!tick){tick=true;requestAnimationFrame(frame)}};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);addEventListener('hashchange',ask);ask();
+if(matchMedia('(hover:hover)').matches){$('#home').addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*-22;my=(e.clientY/innerHeight-.5)*-10;ask()});
+  document.addEventListener('pointerover',e=>{const b=e.target.closest&&e.target.closest('.btn');if(b&&!b.contains(e.relatedTarget)){const r=b.getBoundingClientRect();b.style.setProperty('--mx',e.clientX-r.left+'px');b.style.setProperty('--my',e.clientY-r.top+'px')}})}
+/* menu */
+const M=$('#menu');$('#menu-btn').onclick=()=>M.showModal();$('#menu-x').onclick=()=>M.close();M.querySelectorAll('nav a').forEach(a=>a.onclick=()=>M.close());
+/* years */
+$$('#yrs button').forEach(b=>{const pick=()=>$$('#yrs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));b.onclick=pick;b.onpointerenter=e=>{if(e.pointerType==='mouse')pick()}});
+/* support: what one more monthly partner does */
+const NOW=2800,GOAL=4000,usd=n=>'$'+n.toLocaleString('en-US');
+$$('.amts button').forEach(b=>b.onclick=()=>{picked=true;const on=b.getAttribute('aria-pressed')!=='true',a=on?+b.dataset.a:0;$$('.amts button').forEach(x=>x.setAttribute('aria-pressed',String(on&&x===b)));
+  $('#track u').style.width=100*a/GOAL+'%';$('#count').textContent=usd(NOW+a);$('#givebtn').textContent=a?'Give '+usd(a)+' a month':'Give monthly';
+  $('#does').textContent=a?usd(a)+' a month would bring us to '+usd(NOW+a)+', which leaves '+usd(GOAL-NOW-a)+' to go!':"Right now we're at $2,800 a month, which leaves $1,200 to go!"});
+/* route: start on the country they're in */
+{const n=$('#route li.now'),R=$('#route');if(n)R.scrollLeft=n.offsetLeft-(R.clientWidth-n.offsetWidth)/2}
+/* photos */
+const reel=$('#reel'),pics=$$('#reel img'),look=$('#look');let at=0;
+const put=i=>{at=(i+pics.length)%pics.length;const g=look.querySelector('img');g.src=pics[at].src;g.alt=pics[at].alt};
+pics.forEach((p,i)=>p.parentElement.onclick=()=>{put(i);look.showModal()});
+look.onclick=e=>{const d=e.target.dataset.d;if(d==='0'||e.target===look)look.close();else if(d)put(at+ +d)};
+look.onkeydown=e=>{if(e.key==='ArrowRight')put(at+1);if(e.key==='ArrowLeft')put(at-1)};
+$('#pl').onclick=()=>reel.scrollBy({left:-innerWidth*.7,behavior:calm?'auto':'smooth'});$('#pr').onclick=()=>reel.scrollBy({left:innerWidth*.7,behavior:calm?'auto':'smooth'});
+/* letters */
 fetch('posts.json').then(r=>r.json()).then(d=>{POSTS=d;
   ['All',...new Set(d.map(p=>p.date.slice(0,4)))].forEach(y=>{const c=el('button',{cls:'chip',text:y,'aria-pressed':String(y===year)});c.onclick=()=>{year=y;document.querySelectorAll('#years .chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));draw()};$('#years').append(c)});
   draw();show()}).catch(()=>{$('#cards').replaceChildren(el('p',{text:"Our updates didn't load. Please refresh the page."}))});
